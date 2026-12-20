@@ -1,13 +1,13 @@
 {
-  "total_documents": 2547,
+  "total_documents": 2557,
   "pulsobo_index": {
     "score": 40.88,
     "level": "moderado",
     "interpretation": "Existen señales mixtas con tensión económica relevante.",
     "components": {
-      "stress_average": 56.22,
-      "unfavorable_percentage": 20.1,
-      "high_stress_percentage": 27.44,
+      "stress_average": 56.21,
+      "unfavorable_percentage": 20.14,
+      "high_stress_percentage": 27.38,
       "model_disagreement_percentage": 39.93
     },
     "weights": {
@@ -20,40 +20,40 @@
   },
   "sources": {
     "Unitel": {
-      "count": 903,
-      "percentage": 35.45
+      "count": 906,
+      "percentage": 35.43
     },
     "El Deber": {
-      "count": 583,
-      "percentage": 22.89
+      "count": 584,
+      "percentage": 22.84
     },
     "Los Tiempos": {
       "count": 356,
-      "percentage": 13.98
+      "percentage": 13.92
     },
     "Economy": {
       "count": 310,
-      "percentage": 12.17
+      "percentage": 12.12
     },
     "ABI": {
-      "count": 213,
-      "percentage": 8.36
+      "count": 219,
+      "percentage": 8.56
     },
     "La Razón": {
       "count": 65,
-      "percentage": 2.55
+      "percentage": 2.54
     },
     "El País": {
       "count": 64,
-      "percentage": 2.51
+      "percentage": 2.5
     },
     "ASFI": {
       "count": 19,
-      "percentage": 0.75
+      "percentage": 0.74
     },
     "MEFP": {
       "count": 17,
-      "percentage": 0.67
+      "percentage": 0.66
     },
     "BCB": {
       "count": 9,
@@ -66,76 +66,76 @@
   },
   "tones": {
     "neutral": {
-      "count": 1427,
-      "percentage": 56.03
+      "count": 1433,
+      "percentage": 56.04
     },
     "favorable": {
-      "count": 608,
-      "percentage": 23.87
+      "count": 609,
+      "percentage": 23.82
     },
     "desfavorable": {
-      "count": 512,
-      "percentage": 20.1
+      "count": 515,
+      "percentage": 20.14
     }
   },
   "naive_bayes_tones": {
     "neutral": {
-      "count": 2310,
-      "percentage": 90.69
+      "count": 2320,
+      "percentage": 90.73
     },
     "desfavorable": {
       "count": 191,
-      "percentage": 7.5
+      "percentage": 7.47
     },
     "favorable": {
       "count": 46,
-      "percentage": 1.81
+      "percentage": 1.8
     }
   },
   "transformer_tones": {
     "neutral": {
-      "count": 1427,
-      "percentage": 56.03
+      "count": 1433,
+      "percentage": 56.04
     },
     "favorable": {
-      "count": 608,
-      "percentage": 23.87
+      "count": 609,
+      "percentage": 23.82
     },
     "desfavorable": {
-      "count": 512,
-      "percentage": 20.1
+      "count": 515,
+      "percentage": 20.14
     }
   },
   "topics": {
-    "Precios, alimentos y servicios básicos": {
-      "count": 568,
-      "percentage": 22.3
-    },
-    "Política fiscal, gestión pública y sistema financiero": {
-      "count": 508,
-      "percentage": 19.95
-    },
     "Tipo de cambio, divisas y abastecimiento de combustibles": {
-      "count": 397,
-      "percentage": 15.59
+      "count": 716,
+      "percentage": 28.0
     },
-    "Producción, inversión y régimen cambiario": {
-      "count": 390,
-      "percentage": 15.31
-    },
-    "Comercio exterior, desarrollo y empresas": {
-      "count": 374,
-      "percentage": 14.68
+    "Precios, alimentos y servicios básicos": {
+      "count": 592,
+      "percentage": 23.15
     },
     "Sector productivo, automotor y actividad empresarial": {
-      "count": 310,
-      "percentage": 12.17
+      "count": 373,
+      "percentage": 14.59
+    },
+    "Comercio exterior, desarrollo y empresas": {
+      "count": 298,
+      "percentage": 11.65
+    },
+    "Política fiscal, gestión pública y sistema financiero": {
+      "count": 293,
+      "percentage": 11.46
+    },
+    "Producción, inversión y régimen cambiario": {
+      "count": 285,
+      "percentage": 11.15
     }
   },
   "entities": {
     "YPFB": 543,
     "BCB": 437,
-    "FMI": 239,
+    "FMI": 240,
     "INE": 172,
     "MEFP": 169,
     "BID": 117,
@@ -147,16 +147,16 @@
     "SIN": 21
   },
   "indicators": {
-    "combustibles": 1307,
-    "tipo de cambio": 875,
-    "hidrocarburos": 783,
-    "sistema financiero": 707,
-    "empleo": 483,
-    "importaciones": 440,
+    "combustibles": 1314,
+    "tipo de cambio": 876,
+    "hidrocarburos": 785,
+    "sistema financiero": 708,
+    "empleo": 484,
+    "importaciones": 442,
     "exportaciones": 360,
-    "reservas internacionales": 290,
+    "reservas internacionales": 291,
     "inflación": 220,
-    "déficit fiscal": 218,
+    "déficit fiscal": 219,
     "producto interno bruto": 165,
     "salarios": 84,
     "deuda pública": 72,
@@ -164,31 +164,31 @@
     "balanza comercial": 39
   },
   "stress": {
-    "average": 56.22,
+    "average": 56.21,
     "minimum": 0.0,
     "maximum": 100.0,
     "levels": {
       "moderado": {
-        "count": 1699,
-        "percentage": 66.71
+        "count": 1708,
+        "percentage": 66.8
       },
       "alto": {
         "count": 416,
-        "percentage": 16.33
+        "percentage": 16.27
       },
       "crítico": {
-        "count": 283,
+        "count": 284,
         "percentage": 11.11
       },
       "bajo": {
         "count": 149,
-        "percentage": 5.85
+        "percentage": 5.83
       }
     }
   },
   "model_agreement": {
-    "agreements": 1530,
-    "disagreements": 1017,
+    "agreements": 1536,
+    "disagreements": 1021,
     "agreement_rate": 60.07
   },
   "highest_stress_news": [
@@ -197,7 +197,7 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
       "stress_score": 94,
       "stress_nivel": "crítico",
@@ -206,25 +206,25 @@
       "url": "https://unitel.bo/noticias/economia/ministro-de-economia-estima-cerrar-el-ano-con-75-de-deficit-fiscal-menos-de-lo-proyectado-en-el-pge-reformulado-IA25610293"
     },
     {
-      "titulo": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
+      "titulo": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
       "fuente": "El Deber",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-16T19:35:45Z",
-      "age_hours": 67.66,
-      "stress_score": 78,
+      "effective_at": "2026-12-20T15:17:11Z",
+      "age_hours": 0.22,
+      "stress_score": 88,
       "stress_nivel": "crítico",
-      "tema": "Comercio exterior, desarrollo y empresas",
-      "tono_consolidado": "neutral",
-      "url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657"
+      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tono_consolidado": "desfavorable",
+      "url": "https://eldeber.com.bo/economia/compras-medicamentos-nacionales-caen-7-9-industria-alerta-crisis-2027_1797718894"
     },
     {
       "titulo": "BoliviaLeaks2026: Konata Izumi reivindica el hackeo de Yape",
       "fuente": "El País",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-18T16:37:04Z",
-      "age_hours": 22.64,
+      "effective_at": "2026-12-20T15:17:27Z",
+      "age_hours": 0.22,
       "stress_score": 76,
       "stress_nivel": "crítico",
       "tema": "Comercio exterior, desarrollo y empresas",
@@ -237,38 +237,12 @@
       "fecha": NaN,
       "published_at": NaN,
       "effective_at": "2026-12-18T16:37:04Z",
-      "age_hours": 22.64,
+      "age_hours": 46.89,
       "stress_score": 73,
       "stress_nivel": "alto",
-      "tema": "Comercio exterior, desarrollo y empresas",
+      "tema": "Sector productivo, automotor y actividad empresarial",
       "tono_consolidado": "neutral",
       "url": "https://elpais.bo/nacional/20261216_bolivialeaks2026-amenazan-a-yape-la-billetera-que-usa-medio-pais.html"
-    },
-    {
-      "titulo": "La Asamblea debate un PGE 2027 financiado en un 39,8% con deuda y con un déficit del 6,67%",
-      "fuente": "El Deber",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-16T19:35:45Z",
-      "age_hours": 67.66,
-      "stress_score": 72,
-      "stress_nivel": "alto",
-      "tema": "Producción, inversión y régimen cambiario",
-      "tono_consolidado": "neutral",
-      "url": "https://eldeber.com.bo/economia/asamblea-debate-pge-2027-financiado-39-8-deuda-deficit-6-67_1797377812"
-    },
-    {
-      "titulo": "Camacho llega a Trabajo en plena crisis de empleo formal",
-      "fuente": "El País",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-16T19:35:57Z",
-      "age_hours": 67.66,
-      "stress_score": 70,
-      "stress_nivel": "alto",
-      "tema": "Producción, inversión y régimen cambiario",
-      "tono_consolidado": "desfavorable",
-      "url": "https://elpais.bo/nacional/20261216_camacho-llega-a-trabajo-en-plena-crisis-de-empleo-formal.html"
     },
     {
       "titulo": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
@@ -276,7 +250,7 @@
       "fecha": "2026-12-17T21:41:38-04:00",
       "published_at": "2026-12-18T01:41:38Z",
       "effective_at": "2026-12-18T01:41:38Z",
-      "age_hours": 37.57,
+      "age_hours": 61.82,
       "stress_score": 69,
       "stress_nivel": "alto",
       "tema": "Producción, inversión y régimen cambiario",
@@ -289,7 +263,7 @@
       "fecha": NaN,
       "published_at": NaN,
       "effective_at": "2026-12-19T15:02:09Z",
-      "age_hours": 0.22,
+      "age_hours": 24.47,
       "stress_score": 66,
       "stress_nivel": "alto",
       "tema": "Política fiscal, gestión pública y sistema financiero",
@@ -301,11 +275,11 @@
       "fuente": "El País",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:28Z",
+      "effective_at": "2026-12-20T15:17:26Z",
       "age_hours": 0.22,
       "stress_score": 63,
       "stress_nivel": "alto",
-      "tema": "Precios, alimentos y servicios básicos",
+      "tema": "Sector productivo, automotor y actividad empresarial",
       "tono_consolidado": "neutral",
       "url": "https://elpais.bo/nacional/20261218_cedla-sobre-el-litio-los-recursos-aun-no-son-reservas-probadas.html"
     },
@@ -314,50 +288,76 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
       "stress_score": 63,
       "stress_nivel": "alto",
       "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
       "tono_consolidado": "desfavorable",
       "url": "https://unitel.bo/noticias/economia/ministro-blanco-dice-que-decreto-con-modificaciones-para-el-precio-del-diesel-se-publicara-este-viernes-AA25612233"
+    },
+    {
+      "titulo": "BoliviaLeaks2026: Las voces del Congreso de Hacking Ético",
+      "fuente": "El País",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-17T15:52:32Z",
+      "age_hours": 71.63,
+      "stress_score": 61,
+      "stress_nivel": "alto",
+      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tono_consolidado": "neutral",
+      "url": "https://elpais.bo/nacional/20261214_bolivialeaks2026-las-voces-del-congreso-de-hacking-etico.html"
+    },
+    {
+      "titulo": "El dólar flexible baja por noveno día consecutivo y se cotiza en Bs 11,74",
+      "fuente": "El Deber",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:17:11Z",
+      "age_hours": 0.22,
+      "stress_score": 60,
+      "stress_nivel": "alto",
+      "tema": "Comercio exterior, desarrollo y empresas",
+      "tono_consolidado": "desfavorable",
+      "url": "https://eldeber.com.bo/economia/dolar-flexible-baja-noveno-dia-consecutivo-cotiza-bs-11-74_1797682062"
     }
   ],
   "news": [
     {
-      "titulo": "El agro crece pese a un año de incertidumbre y protestas",
+      "titulo": "BoliviaLeaks2026: Konata Izumi reivindica el hackeo de Yape",
       "fuente": "El País",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:32Z",
+      "effective_at": "2026-12-20T15:17:27Z",
       "age_hours": 0.22,
       "tema": "Comercio exterior, desarrollo y empresas",
-      "tono_consolidado": "favorable",
-      "stress_score": 47,
-      "stress_nivel": "moderado",
-      "url": "https://elpais.bo/nacional/20261217_el-agro-crece-pese-a-un-ano-de-incertidumbre-y-protestas.html"
+      "tono_consolidado": "neutral",
+      "stress_score": 76,
+      "stress_nivel": "crítico",
+      "url": "https://elpais.bo/nacional/20261217_bolivialeaks2026-konata-izumi-reivindica-el-hackeo-de-yape.html"
     },
     {
-      "titulo": "Chile prevé vender energía renovable a Bolivia",
+      "titulo": "Cedla: Urge tener una base de información común para debatir la estrategia del litio",
       "fuente": "El País",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:31Z",
+      "effective_at": "2026-12-20T15:17:27Z",
       "age_hours": 0.22,
-      "tema": "Precios, alimentos y servicios básicos",
+      "tema": "Sector productivo, automotor y actividad empresarial",
       "tono_consolidado": "neutral",
-      "stress_score": 50,
+      "stress_score": 54,
       "stress_nivel": "moderado",
-      "url": "https://elpais.bo/nacional/20261217_chile-preve-vender-energia-renovable-a-bolivia.html"
+      "url": "https://elpais.bo/nacional/20261217_cedla-urge-tener-una-base-de-informacion-comun-para-debatir-la-estrategia-del-litio.html"
     },
     {
       "titulo": "Cedla sobre el litio: Los recursos aún no son reservas probadas",
       "fuente": "El País",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:28Z",
+      "effective_at": "2026-12-20T15:17:26Z",
       "age_hours": 0.22,
-      "tema": "Precios, alimentos y servicios básicos",
+      "tema": "Sector productivo, automotor y actividad empresarial",
       "tono_consolidado": "neutral",
       "stress_score": 63,
       "stress_nivel": "alto",
@@ -368,7 +368,7 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
       "tema": "Producción, inversión y régimen cambiario",
       "tono_consolidado": "desfavorable",
@@ -381,7 +381,7 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
       "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
       "tono_consolidado": "desfavorable",
@@ -394,9 +394,9 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
-      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "desfavorable",
       "stress_score": 58,
       "stress_nivel": "moderado",
@@ -407,7 +407,7 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
       "tema": "Producción, inversión y régimen cambiario",
       "tono_consolidado": "neutral",
@@ -420,72 +420,59 @@
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
-      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
       "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
       "url": "https://unitel.bo/noticias/economia/gobierno-anade-un-parrafo-al-decreto-5716-y-habilita-la-revision-de-costos-para-actualizar-el-precio-del-diesel-KA25613382"
     },
     {
-      "titulo": "YPFB cambia su modelo de negocio: importará crudo para refinarlo y venderlo en el país",
+      "titulo": "“Es la respuesta al compromiso asumido con los transportistas”, dice vocero sobre modificación en el DS 5716",
       "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:18Z",
+      "effective_at": "2026-12-20T15:17:19Z",
       "age_hours": 0.22,
-      "tema": "Política fiscal, gestión pública y sistema financiero",
-      "tono_consolidado": "neutral",
+      "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
+      "tono_consolidado": "favorable",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://unitel.bo/noticias/economia/ypfb-cambia-su-modelo-de-negocio-importara-crudo-para-refinarlo-y-venderlo-en-el-pais-MB25605922"
+      "url": "https://unitel.bo/noticias/economia/es-la-respuesta-al-compromiso-asumido-con-los-transportistas-dice-vocero-sobre-modificacion-en-el-ds-5716-JA25618616"
     },
     {
-      "titulo": "La caída en la producción de crudo deja ociosa más del 60% de la capacidad de las refinerías",
-      "fuente": "El Deber",
+      "titulo": "Vocero sobre la subvención de la gasolina y el gas: “Tomamos las previsiones para que ese tema no esté en agenda”",
+      "fuente": "Unitel",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:09Z",
+      "effective_at": "2026-12-20T15:17:18Z",
       "age_hours": 0.22,
-      "tema": "Política fiscal, gestión pública y sistema financiero",
+      "tema": "Producción, inversión y régimen cambiario",
+      "tono_consolidado": "neutral",
+      "stress_score": 56,
+      "stress_nivel": "moderado",
+      "url": "https://unitel.bo/noticias/economia/vocero-sobre-la-subvencion-de-la-gasolina-y-el-gas-tomamos-las-previsiones-para-que-ese-tema-no-este-en-agenda-DD25621471"
+    },
+    {
+      "titulo": "El plazo para cumplir la Inspección técnica vehicular sin multas termina el domingo, ¿se ampliará?",
+      "fuente": "Unitel",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:17:18Z",
+      "age_hours": 0.22,
+      "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
       "tono_consolidado": "desfavorable",
-      "stress_score": 66,
-      "stress_nivel": "alto",
-      "url": "https://eldeber.com.bo/economia/caida-produccion-crudo-deja-ociosa-60-capacidad-refinerias_1797612305"
-    },
-    {
-      "titulo": "YPFB Refinación anuncia importación de crudo para producir combustibles y venderlos sin subvención",
-      "fuente": "El Deber",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:09Z",
-      "age_hours": 0.22,
-      "tema": "Política fiscal, gestión pública y sistema financiero",
-      "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://eldeber.com.bo/economia/ypfb-refinacion-anuncia-importacion-crudo-producir-combustibles-venderlos-subvencion_1797607120"
-    },
-    {
-      "titulo": "YPFB calcula que necesita $us 350 millones para importar crudo",
-      "fuente": "El Deber",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:09Z",
-      "age_hours": 0.22,
-      "tema": "Política fiscal, gestión pública y sistema financiero",
-      "tono_consolidado": "neutral",
-      "stress_score": 50,
-      "stress_nivel": "moderado",
-      "url": "https://eldeber.com.bo/economia/ypfb-calcula-necesita-us-350-millones-importar-crudo_1797614021"
+      "url": "https://unitel.bo/noticias/economia/el-plazo-para-cumplir-la-inspeccion-tecnica-vehicular-sin-multas-termina-el-domingo-se-ampliara-ID25621191"
     },
     {
       "titulo": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
       "fuente": "El Deber",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:09Z",
+      "effective_at": "2026-12-20T15:17:12Z",
       "age_hours": 0.22,
       "tema": "Política fiscal, gestión pública y sistema financiero",
       "tono_consolidado": "neutral",
@@ -494,13 +481,26 @@
       "url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464"
     },
     {
+      "titulo": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
+      "fuente": "El Deber",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:17:11Z",
+      "age_hours": 0.22,
+      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tono_consolidado": "desfavorable",
+      "stress_score": 88,
+      "stress_nivel": "crítico",
+      "url": "https://eldeber.com.bo/economia/compras-medicamentos-nacionales-caen-7-9-industria-alerta-crisis-2027_1797718894"
+    },
+    {
       "titulo": "El dólar flexible baja por noveno día consecutivo y se cotiza en Bs 11,74",
       "fuente": "El Deber",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:08Z",
+      "effective_at": "2026-12-20T15:17:11Z",
       "age_hours": 0.22,
-      "tema": "Sector productivo, automotor y actividad empresarial",
+      "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "desfavorable",
       "stress_score": 60,
       "stress_nivel": "alto",
@@ -511,7 +511,7 @@
       "fuente": "El Deber",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:08Z",
+      "effective_at": "2026-12-20T15:17:11Z",
       "age_hours": 0.22,
       "tema": "Precios, alimentos y servicios básicos",
       "tono_consolidado": "favorable",
@@ -520,24 +520,11 @@
       "url": "https://eldeber.com.bo/economia/silva-bolivia-tiene-oportunidad-recuperar-terreno-mercados-carbono_1797635217"
     },
     {
-      "titulo": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
-      "fuente": "El Deber",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:08Z",
-      "age_hours": 0.22,
-      "tema": "Sector productivo, automotor y actividad empresarial",
-      "tono_consolidado": "neutral",
-      "stress_score": 50,
-      "stress_nivel": "moderado",
-      "url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672"
-    },
-    {
       "titulo": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
       "fuente": "El Deber",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:02:08Z",
+      "effective_at": "2026-12-20T15:17:11Z",
       "age_hours": 0.22,
       "tema": "Producción, inversión y régimen cambiario",
       "tono_consolidado": "favorable",
@@ -546,24 +533,37 @@
       "url": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452"
     },
     {
-      "titulo": "¿TIENES UN CRÉDITO EN DÓLARES? LA RESOLUCIÓN 416 NO FIJA EL PAGO A Bs 6,96 PARA TODOS LOS CONTRATOS ANTERIORES AL 26 DE JUNIO | ASFI",
+      "titulo": "¿USAS SERVICIOS FINANCIEROS DIGITALES? CONOCE LAS 36 FINTECH EN PROCESO DE REGULACIÓN DE ASFI | ASFI",
       "fuente": "ASFI",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:01:53Z",
+      "effective_at": "2026-12-20T15:16:49Z",
       "age_hours": 0.23,
       "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://www.asfi.gob.bo/node/1479"
+      "url": "https://www.asfi.gob.bo/node/1477"
+    },
+    {
+      "titulo": "¿CÓMO SABER SI UNA APP O PLATAFORMA FINANCIERA ESTÁ AUTORIZADA POR ASFI? | ASFI",
+      "fuente": "ASFI",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:16:49Z",
+      "age_hours": 0.23,
+      "tema": "Comercio exterior, desarrollo y empresas",
+      "tono_consolidado": "neutral",
+      "stress_score": 50,
+      "stress_nivel": "moderado",
+      "url": "https://www.asfi.gob.bo/node/1478"
     },
     {
       "titulo": "¡UN CÓDIGO QR PUEDE VACIAR TU CUENTA! ASFI ADVIERTE SOBRE NUEVAS MODALIDADES DE ESTAFA DIGITAL | ASFI",
       "fuente": "ASFI",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:01:52Z",
+      "effective_at": "2026-12-20T15:16:48Z",
       "age_hours": 0.23,
       "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "favorable",
@@ -572,11 +572,50 @@
       "url": "https://www.asfi.gob.bo/node/1486"
     },
     {
+      "titulo": "¿TIENES UN CRÉDITO EN DÓLARES? LA RESOLUCIÓN 416 NO FIJA EL PAGO A Bs 6,96 PARA TODOS LOS CONTRATOS ANTERIORES AL 26 DE JUNIO | ASFI",
+      "fuente": "ASFI",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:16:48Z",
+      "age_hours": 0.23,
+      "tema": "Comercio exterior, desarrollo y empresas",
+      "tono_consolidado": "neutral",
+      "stress_score": 50,
+      "stress_nivel": "moderado",
+      "url": "https://www.asfi.gob.bo/node/1479"
+    },
+    {
+      "titulo": "ASFI: LOS CRÉDITOS PRODUCTIVOS VIGENTES NO TENDRÁN INCREMENTO EN SU TASA DE INTERÉS | ASFI",
+      "fuente": "ASFI",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:16:47Z",
+      "age_hours": 0.23,
+      "tema": "Comercio exterior, desarrollo y empresas",
+      "tono_consolidado": "neutral",
+      "stress_score": 50,
+      "stress_nivel": "moderado",
+      "url": "https://www.asfi.gob.bo/node/1489"
+    },
+    {
+      "titulo": "¿QUÉ CAMBIA CON LOS NUEVOS LÍMITES DE TASAS DE INTERÉS PARA CRÉDITOS PRODUCTIVOS? | ASFI",
+      "fuente": "ASFI",
+      "fecha": NaN,
+      "published_at": NaN,
+      "effective_at": "2026-12-20T15:16:47Z",
+      "age_hours": 0.23,
+      "tema": "Comercio exterior, desarrollo y empresas",
+      "tono_consolidado": "neutral",
+      "stress_score": 50,
+      "stress_nivel": "moderado",
+      "url": "https://www.asfi.gob.bo/node/1497"
+    },
+    {
       "titulo": "Cajeros automáticos para personas con discapacidad | ASFI",
       "fuente": "ASFI",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:01:50Z",
+      "effective_at": "2026-12-20T15:16:46Z",
       "age_hours": 0.23,
       "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "neutral",
@@ -589,7 +628,7 @@
       "fuente": "ASFI",
       "fecha": NaN,
       "published_at": NaN,
-      "effective_at": "2026-12-19T15:01:49Z",
+      "effective_at": "2026-12-20T15:16:45Z",
       "age_hours": 0.23,
       "tema": "Comercio exterior, desarrollo y empresas",
       "tono_consolidado": "neutral",
@@ -598,137 +637,98 @@
       "url": "https://www.asfi.gob.bo/la/derechos-del-consumidor-financiero"
     },
     {
-      "titulo": "Paz afirma que el Gobierno cumplió con el transporte tras introducir mejoras de eficiencia en el precio del diésel",
+      "titulo": "El anta, el gigante silencioso que trabaja como jardinero del bosque",
       "fuente": "ABI",
-      "fecha": "2026-12-19T14:42:34+00:00",
-      "published_at": "2026-12-19T14:42:34Z",
-      "effective_at": "2026-12-19T14:42:34Z",
-      "age_hours": 0.55,
-      "tema": "Sector productivo, automotor y actividad empresarial",
-      "tono_consolidado": "favorable",
-      "stress_score": 50,
-      "stress_nivel": "moderado",
-      "url": "https://abi.bo/paz-afirma-que-el-gobierno-cumplio-con-el-transporte-tras-introducir-mejoras-de-eficiencia-en-el-precio-del-diesel"
-    },
-    {
-      "titulo": "La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques",
-      "fuente": "ABI",
-      "fecha": "2026-12-19T14:33:09+00:00",
-      "published_at": "2026-12-19T14:33:09Z",
-      "effective_at": "2026-12-19T14:33:09Z",
-      "age_hours": 0.71,
+      "fecha": "2026-12-20T13:41:00+00:00",
+      "published_at": "2026-12-20T13:41:00Z",
+      "effective_at": "2026-12-20T13:41:00Z",
+      "age_hours": 1.83,
       "tema": "Precios, alimentos y servicios básicos",
       "tono_consolidado": "neutral",
-      "stress_score": 54,
+      "stress_score": 51,
       "stress_nivel": "moderado",
-      "url": "https://abi.bo/la-amazonia-beniana-recibira-us-10-millones-para-prevenir-incendios-y-recuperar-bosques"
+      "url": "https://abi.bo/el-anta-el-gigante-silencioso-que-trabaja-como-jardinero-del-bosque"
     },
     {
-      "titulo": "Maribel Condori, periodista de ABI, recibe reconocimiento en premio de periodismo económico",
+      "titulo": "Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí",
       "fuente": "ABI",
-      "fecha": "2026-12-19T02:06:00+00:00",
-      "published_at": "2026-12-19T02:06:00Z",
-      "effective_at": "2026-12-19T02:06:00Z",
-      "age_hours": 13.16,
-      "tema": "Precios, alimentos y servicios básicos",
-      "tono_consolidado": "neutral",
-      "stress_score": 45,
-      "stress_nivel": "moderado",
-      "url": "https://abi.bo/maribel-condori-periodista-de-abi-recibe-reconocimiento-en-premio-de-periodismo-economico"
-    },
-    {
-      "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
-      "fuente": "ABI",
-      "fecha": "2026-12-19T02:05:37+00:00",
-      "published_at": "2026-12-19T02:05:37Z",
-      "effective_at": "2026-12-19T02:05:37Z",
-      "age_hours": 13.17,
-      "tema": "Producción, inversión y régimen cambiario",
-      "tono_consolidado": "neutral",
+      "fecha": "2026-12-20T01:41:14+00:00",
+      "published_at": "2026-12-20T01:41:14Z",
+      "effective_at": "2026-12-20T01:41:14Z",
+      "age_hours": 13.82,
+      "tema": "Política fiscal, gestión pública y sistema financiero",
+      "tono_consolidado": "desfavorable",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://abi.bo/gobierno-perfila-en-enero-analisis-tripartito-al-posible-incremento-salarial"
+      "url": "https://abi.bo/sucre-investigan-a-dos-personas-por-acopio-de-mas-de-8-000-litros-de-gasolina-con-destino-a-potosi"
     },
     {
-      "titulo": "Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta mayor inversión para 2027",
+      "titulo": "Carretera Santa Cruz–Abapó prevé una inversión de Bs 5 millones para su conservación",
       "fuente": "ABI",
-      "fecha": "2026-12-19T02:03:07+00:00",
-      "published_at": "2026-12-19T02:03:07Z",
-      "effective_at": "2026-12-19T02:03:07Z",
-      "age_hours": 13.21,
-      "tema": "Precios, alimentos y servicios básicos",
+      "fecha": "2026-12-20T00:01:57+00:00",
+      "published_at": "2026-12-20T00:01:57Z",
+      "effective_at": "2026-12-20T00:01:57Z",
+      "age_hours": 15.48,
+      "tema": "Política fiscal, gestión pública y sistema financiero",
       "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://abi.bo/revilla-entrega-semillas-de-alfalfa-y-cajas-apicolas-a-municipios-de-la-paz-y-proyecta-mayor-inversion-para-2027"
+      "url": "https://abi.bo/carretera-santa-cruz-abapo-preve-una-inversion-de-bs-5-millones-para-su-conservacion"
     },
     {
-      "titulo": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+      "titulo": "Decomisan más de 250 litros de gasolina comercializados sin autorización en San Julián",
       "fuente": "ABI",
-      "fecha": "2026-12-18T23:50:27+00:00",
-      "published_at": "2026-12-18T23:50:27Z",
-      "effective_at": "2026-12-18T23:50:27Z",
-      "age_hours": 15.42,
-      "tema": "Sector productivo, automotor y actividad empresarial",
+      "fecha": "2026-12-19T22:36:45+00:00",
+      "published_at": "2026-12-19T22:36:45Z",
+      "effective_at": "2026-12-19T22:36:45Z",
+      "age_hours": 16.9,
+      "tema": "Política fiscal, gestión pública y sistema financiero",
       "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://abi.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel"
+      "url": "https://abi.bo/decomisan-mas-de-250-litros-de-gasolina-comercializados-sin-autorizacion-en-san-julian"
     },
     {
-      "titulo": "YPFB presenta “Una nueva ruta para la energía”",
-      "fuente": "Los Tiempos",
-      "fecha": "2026-12-18T16:47:26-04:00",
-      "published_at": "2026-12-18T20:47:26Z",
-      "effective_at": "2026-12-18T20:47:26Z",
-      "age_hours": 18.47,
-      "tema": "Precios, alimentos y servicios básicos",
-      "tono_consolidado": "favorable",
-      "stress_score": 50,
-      "stress_nivel": "moderado",
-      "url": "https://www.lostiempos.com/actualidad/economia/20261218/ypfb-presenta-nueva-ruta-energia"
-    },
-    {
-      "titulo": "YPFB impulsa nuevo modelo de refinación que proyecta incrementar en 10.000 barriles la producción en 2027",
+      "titulo": "Vocero presidencial afirma que no hay fecha para analizar la subvención de la gasolina",
       "fuente": "ABI",
-      "fecha": "2026-12-18T19:43:57+00:00",
-      "published_at": "2026-12-18T19:43:57Z",
-      "effective_at": "2026-12-18T19:43:57Z",
-      "age_hours": 19.53,
-      "tema": "Precios, alimentos y servicios básicos",
-      "tono_consolidado": "favorable",
+      "fecha": "2026-12-19T20:20:28+00:00",
+      "published_at": "2026-12-19T20:20:28Z",
+      "effective_at": "2026-12-19T20:20:28Z",
+      "age_hours": 19.17,
+      "tema": "Tipo de cambio, divisas y abastecimiento de combustibles",
+      "tono_consolidado": "neutral",
       "stress_score": 50,
       "stress_nivel": "moderado",
-      "url": "https://abi.bo/ypfb-impulsa-nuevo-modelo-de-refinacion-que-proyecta-incrementar-en-10-000-barriles-la-produccion-en-2027"
+      "url": "https://abi.bo/vocero-presidencial-afirma-que-no-hay-fecha-para-analizar-la-subvencion-de-la-gasolina"
     },
     {
-      "titulo": "BoliviaLeaks2026: Konata Izumi reivindica el hackeo de Yape",
-      "fuente": "El País",
-      "fecha": NaN,
-      "published_at": NaN,
-      "effective_at": "2026-12-18T16:37:04Z",
-      "age_hours": 22.64,
-      "tema": "Comercio exterior, desarrollo y empresas",
+      "titulo": "Convierten en Sucre el primer micro de transporte público de diésel a GNV",
+      "fuente": "ABI",
+      "fecha": "2026-12-19T15:51:28+00:00",
+      "published_at": "2026-12-19T15:51:28Z",
+      "effective_at": "2026-12-19T15:51:28Z",
+      "age_hours": 23.65,
+      "tema": "Política fiscal, gestión pública y sistema financiero",
       "tono_consolidado": "neutral",
-      "stress_score": 76,
-      "stress_nivel": "crítico",
-      "url": "https://elpais.bo/nacional/20261217_bolivialeaks2026-konata-izumi-reivindica-el-hackeo-de-yape.html"
+      "stress_score": 50,
+      "stress_nivel": "moderado",
+      "url": "https://abi.bo/convierten-en-sucre-el-primer-micro-de-transporte-publico-de-diesel-a-gnv"
     }
   ],
   "temporal_quality": {
-    "historical_documents": 2547,
-    "operational_documents": 86,
-    "excluded_documents": 2461,
+    "historical_documents": 2557,
+    "operational_documents": 84,
+    "excluded_documents": 2473,
     "recent_window_hours": 72,
     "date_quality": {
-      "inferred_collected": 1476,
-      "published": 956,
+      "inferred_collected": 1480,
+      "published": 962,
       "missing": 115
     },
     "exclusion_reasons": {
-      "outside_operational_window": 2346,
+      "outside_operational_window": 2358,
       "missing_date": 115,
-      "recent": 86
+      "recent": 84
     }
   },
   "operational_window": {
@@ -736,28 +736,12 @@
     "description": "Indicadores actuales calculados sobre noticias publicadas o recolectadas durante las últimas 72 horas."
   },
   "event_analysis": {
-    "documents": 86,
-    "events": 69,
-    "compression_ratio": 19.77,
+    "documents": 84,
+    "events": 73,
+    "compression_ratio": 13.1,
     "similarity_threshold": 0.48,
-    "multi_source_events": 7,
+    "multi_source_events": 5,
     "items": [
-      {
-        "event_id": "evt-ce69954b7e0d",
-        "event_title": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
-        "documents": 4,
-        "unique_sources": 3,
-        "sources": "[\"ABI\", \"El Deber\", \"Unitel\"]",
-        "effective_at": "2026-12-19T15:02:18+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
-        "dominant_indicator": "combustibles",
-        "dominant_entity": "",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
-        "representative_tone": "neutral"
-      },
       {
         "event_id": "evt-4826dc243e28",
         "event_title": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
@@ -775,22 +759,6 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-6bd336f4e8fb",
-        "event_title": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
-        "documents": 3,
-        "unique_sources": 2,
-        "sources": "[\"El Deber\", \"Los Tiempos\"]",
-        "effective_at": "2026-12-17T13:40:28+00:00",
-        "average_stress": 60.67,
-        "maximum_stress": 78.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "ASFI",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657",
-        "representative_tone": "neutral"
-      },
-      {
         "event_id": "evt-a95caeaa98e1",
         "event_title": "Bolivia cierra el año con superávit comercial de $us 2.300 millones",
         "documents": 3,
@@ -799,7 +767,7 @@
         "effective_at": "2026-12-18T16:36:50+00:00",
         "average_stress": 47.0,
         "maximum_stress": 58.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "déficit fiscal",
         "dominant_entity": "INE",
         "representative_source": "El Deber",
@@ -815,7 +783,7 @@
         "effective_at": "2026-12-19T15:02:32+00:00",
         "average_stress": 38.33,
         "maximum_stress": 47.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "tipo de cambio",
         "dominant_entity": "",
         "representative_source": "El País",
@@ -823,19 +791,19 @@
         "representative_tone": "favorable"
       },
       {
-        "event_id": "evt-21742ea796a6",
-        "event_title": "Cuatro entidades activan campaña tras 2.229 reclamos de fraude digital",
+        "event_id": "evt-ebd405f9ab3b",
+        "event_title": "Vocero sobre la subvención de la gasolina y el gas: “Tomamos las previsiones para que ese tema no esté en agenda”",
         "documents": 2,
         "unique_sources": 2,
-        "sources": "[\"El Deber\", \"Los Tiempos\"]",
-        "effective_at": "2026-12-17T15:51:37+00:00",
-        "average_stress": 48.0,
+        "sources": "[\"ABI\", \"Unitel\"]",
+        "effective_at": "2026-12-20T15:17:18+00:00",
+        "average_stress": 53.0,
         "maximum_stress": 56.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "ASFI",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
+        "dominant_topic": "Producción, inversión y régimen cambiario",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "FMI",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/vocero-sobre-la-subvencion-de-la-gasolina-y-el-gas-tomamos-las-previsiones-para-que-ese-tema-no-este-en-agenda-DD25621471",
         "representative_tone": "neutral"
       },
       {
@@ -847,7 +815,7 @@
         "effective_at": "2026-12-18T20:47:26+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
         "dominant_indicator": "combustibles",
         "dominant_entity": "YPFB",
         "representative_source": "ABI",
@@ -855,44 +823,12 @@
         "representative_tone": "favorable"
       },
       {
-        "event_id": "evt-829a43648fa8",
-        "event_title": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
-        "documents": 2,
-        "unique_sources": 1,
-        "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-18T16:36:50+00:00",
-        "average_stress": 55.0,
-        "maximum_stress": 55.0,
-        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
-        "dominant_indicator": "tipo de cambio",
-        "dominant_entity": "BCB",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
-        "representative_tone": "desfavorable"
-      },
-      {
-        "event_id": "evt-124effe02772",
-        "event_title": "Asoban advierte que los usuarios son el eslabón más vulnerable frente a las estafas digitales",
-        "documents": 2,
-        "unique_sources": 1,
-        "sources": "[\"Unitel\"]",
-        "effective_at": "2026-12-17T15:51:59+00:00",
-        "average_stress": 52.5,
-        "maximum_stress": 55.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "",
-        "representative_source": "Unitel",
-        "representative_url": "https://unitel.bo/noticias/economia/asoban-advierte-que-los-usuarios-son-el-eslabon-mas-vulnerable-frente-a-las-estafas-digitales-KG25543229",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-4aeb88acc560",
+        "event_id": "evt-1e167d449bdc",
         "event_title": "¿QUÉ CAMBIA CON LOS NUEVOS LÍMITES DE TASAS DE INTERÉS PARA CRÉDITOS PRODUCTIVOS? | ASFI",
         "documents": 2,
         "unique_sources": 1,
         "sources": "[\"ASFI\"]",
-        "effective_at": "2026-12-18T16:36:37+00:00",
+        "effective_at": "2026-12-20T15:16:47+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
         "dominant_topic": "Comercio exterior, desarrollo y empresas",
@@ -900,6 +836,22 @@
         "dominant_entity": "ASFI",
         "representative_source": "ASFI",
         "representative_url": "https://www.asfi.gob.bo/node/1497",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-3d7b95761344",
+        "event_title": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+        "documents": 2,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-19T14:42:34+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel",
         "representative_tone": "neutral"
       },
       {
@@ -919,12 +871,12 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-c29bbb1bdefd",
+        "event_id": "evt-2202c0e6c3d8",
         "event_title": "Ministro de Economía estima cerrar el año con 7,5% de déficit fiscal, menos de lo proyectado en el PGE reformulado",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"Unitel\"]",
-        "effective_at": "2026-12-19T15:02:18+00:00",
+        "effective_at": "2026-12-20T15:17:19+00:00",
         "average_stress": 94.0,
         "maximum_stress": 94.0,
         "dominant_topic": "Producción, inversión y régimen cambiario",
@@ -935,12 +887,28 @@
         "representative_tone": "desfavorable"
       },
       {
-        "event_id": "evt-858c678d8d86",
+        "event_id": "evt-85cdd082f18a",
+        "event_title": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El Deber\"]",
+        "effective_at": "2026-12-20T15:17:11+00:00",
+        "average_stress": 88.0,
+        "maximum_stress": 88.0,
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+        "dominant_indicator": "tipo de cambio",
+        "dominant_entity": "",
+        "representative_source": "El Deber",
+        "representative_url": "https://eldeber.com.bo/economia/compras-medicamentos-nacionales-caen-7-9-industria-alerta-crisis-2027_1797718894",
+        "representative_tone": "desfavorable"
+      },
+      {
+        "event_id": "evt-11a567f0796c",
         "event_title": "BoliviaLeaks2026: Konata Izumi reivindica el hackeo de Yape",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"El País\"]",
-        "effective_at": "2026-12-18T16:37:04+00:00",
+        "effective_at": "2026-12-20T15:17:27+00:00",
         "average_stress": 76.0,
         "maximum_stress": 76.0,
         "dominant_topic": "Comercio exterior, desarrollo y empresas",
@@ -959,44 +927,12 @@
         "effective_at": "2026-12-18T16:37:04+00:00",
         "average_stress": 73.0,
         "maximum_stress": 73.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "tipo de cambio",
         "dominant_entity": "",
         "representative_source": "El País",
         "representative_url": "https://elpais.bo/nacional/20261216_bolivialeaks2026-amenazan-a-yape-la-billetera-que-usa-medio-pais.html",
         "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-79d92d0153f5",
-        "event_title": "La Asamblea debate un PGE 2027 financiado en un 39,8% con deuda y con un déficit del 6,67%",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-16T19:35:45+00:00",
-        "average_stress": 72.0,
-        "maximum_stress": 72.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
-        "dominant_indicator": "deuda pública",
-        "dominant_entity": "BCB",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/asamblea-debate-pge-2027-financiado-39-8-deuda-deficit-6-67_1797377812",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-e6ac109e9515",
-        "event_title": "Camacho llega a Trabajo en plena crisis de empleo formal",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El País\"]",
-        "effective_at": "2026-12-16T19:35:57+00:00",
-        "average_stress": 70.0,
-        "maximum_stress": 70.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
-        "dominant_indicator": "producto interno bruto",
-        "dominant_entity": "",
-        "representative_source": "El País",
-        "representative_url": "https://elpais.bo/nacional/20261216_camacho-llega-a-trabajo-en-plena-crisis-de-empleo-formal.html",
-        "representative_tone": "desfavorable"
       },
       {
         "event_id": "evt-77b04286ba7d",
@@ -1015,15 +951,15 @@
         "representative_tone": "desfavorable"
       },
       {
-        "event_id": "evt-664d5a29ddc6",
+        "event_id": "evt-eb22bab2a9b5",
         "event_title": "Cedla sobre el litio: Los recursos aún no son reservas probadas",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"El País\"]",
-        "effective_at": "2026-12-19T15:02:28+00:00",
+        "effective_at": "2026-12-20T15:17:26+00:00",
         "average_stress": 63.0,
         "maximum_stress": 63.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "reservas internacionales",
         "dominant_entity": "",
         "representative_source": "El País",
@@ -1031,12 +967,12 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-4b73c7164ad3",
+        "event_id": "evt-97f4d2b3c154",
         "event_title": "Ministro Blanco dice que decreto con modificaciones para el precio del diésel se publicará este viernes",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"Unitel\"]",
-        "effective_at": "2026-12-19T15:02:18+00:00",
+        "effective_at": "2026-12-20T15:17:19+00:00",
         "average_stress": 63.0,
         "maximum_stress": 63.0,
         "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
@@ -1055,7 +991,7 @@
         "effective_at": "2026-12-17T15:52:32+00:00",
         "average_stress": 61.0,
         "maximum_stress": 61.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "empleo",
         "dominant_entity": "",
         "representative_source": "El País",
@@ -1063,31 +999,15 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-def53fa6a6ee",
-        "event_title": "Estafas digitales desatan ola de denuncias por robos bancarios",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-16T19:35:45+00:00",
-        "average_stress": 61.0,
-        "maximum_stress": 61.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "empleo",
-        "dominant_entity": "ASFI",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/estafas-digitales-desatan-ola-denuncias-robos-bancarios_1797418479",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-a6c69a22ece2",
+        "event_id": "evt-5449d9a8a408",
         "event_title": "El dólar flexible baja por noveno día consecutivo y se cotiza en Bs 11,74",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-19T15:02:08+00:00",
+        "effective_at": "2026-12-20T15:17:11+00:00",
         "average_stress": 60.0,
         "maximum_stress": 60.0,
-        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
         "dominant_indicator": "tipo de cambio",
         "dominant_entity": "BCB",
         "representative_source": "El Deber",
@@ -1119,7 +1039,7 @@
         "effective_at": "2026-12-17T15:51:38+00:00",
         "average_stress": 59.0,
         "maximum_stress": 59.0,
-        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
         "dominant_indicator": "hidrocarburos",
         "dominant_entity": "YPFB",
         "representative_source": "El Deber",
@@ -1127,15 +1047,15 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-2b656c88ad55",
+        "event_id": "evt-a6eddc4d9f09",
         "event_title": "El dólar se cotiza a Bs 11,74 este sábado y continúa con su tendencia a bajar",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"Unitel\"]",
-        "effective_at": "2026-12-19T15:02:18+00:00",
+        "effective_at": "2026-12-20T15:17:19+00:00",
         "average_stress": 58.0,
         "maximum_stress": 58.0,
-        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
         "dominant_indicator": "tipo de cambio",
         "dominant_entity": "BCB",
         "representative_source": "Unitel",
@@ -1151,7 +1071,7 @@
         "effective_at": "2026-12-17T15:52:34+00:00",
         "average_stress": 58.0,
         "maximum_stress": 58.0,
-        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "reservas internacionales",
         "dominant_entity": "YPFB",
         "representative_source": "El País",
@@ -1159,12 +1079,12 @@
         "representative_tone": "desfavorable"
       },
       {
-        "event_id": "evt-03471c288f3e",
+        "event_id": "evt-3e56d96d5341",
         "event_title": "¡UN CÓDIGO QR PUEDE VACIAR TU CUENTA! ASFI ADVIERTE SOBRE NUEVAS MODALIDADES DE ESTAFA DIGITAL | ASFI",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"ASFI\"]",
-        "effective_at": "2026-12-19T15:01:52+00:00",
+        "effective_at": "2026-12-20T15:16:48+00:00",
         "average_stress": 56.0,
         "maximum_stress": 56.0,
         "dominant_topic": "Comercio exterior, desarrollo y empresas",
@@ -1173,6 +1093,38 @@
         "representative_source": "ASFI",
         "representative_url": "https://www.asfi.gob.bo/node/1486",
         "representative_tone": "favorable"
+      },
+      {
+        "event_id": "evt-d18567a02e0b",
+        "event_title": "Cuatro entidades activan campaña tras 2.229 reclamos de fraude digital",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El Deber\"]",
+        "effective_at": "2026-12-17T15:51:37+00:00",
+        "average_stress": 56.0,
+        "maximum_stress": 56.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "ASFI",
+        "representative_source": "El Deber",
+        "representative_url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-85d5355d7dd4",
+        "event_title": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El Deber\"]",
+        "effective_at": "2026-12-18T16:36:50+00:00",
+        "average_stress": 55.0,
+        "maximum_stress": 55.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "tipo de cambio",
+        "dominant_entity": "BCB",
+        "representative_source": "El Deber",
+        "representative_url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
+        "representative_tone": "desfavorable"
       },
       {
         "event_id": "evt-bbe20eccbf14",
@@ -1191,6 +1143,22 @@
         "representative_tone": "favorable"
       },
       {
+        "event_id": "evt-1974a6aff947",
+        "event_title": "Cedla: Urge tener una base de información común para debatir la estrategia del litio",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El País\"]",
+        "effective_at": "2026-12-20T15:17:27+00:00",
+        "average_stress": 54.0,
+        "maximum_stress": 54.0,
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+        "dominant_indicator": "reservas internacionales",
+        "dominant_entity": "",
+        "representative_source": "El País",
+        "representative_url": "https://elpais.bo/nacional/20261217_cedla-urge-tener-una-base-de-informacion-comun-para-debatir-la-estrategia-del-litio.html",
+        "representative_tone": "neutral"
+      },
+      {
         "event_id": "evt-59dae5bc3ea1",
         "event_title": "La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques",
         "documents": 1,
@@ -1204,22 +1172,6 @@
         "dominant_entity": "",
         "representative_source": "ABI",
         "representative_url": "https://abi.bo/la-amazonia-beniana-recibira-us-10-millones-para-prevenir-incendios-y-recuperar-bosques",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-863b2f44337e",
-        "event_title": "Cedla: Urge tener una base de información común para debatir la estrategia del litio",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El País\"]",
-        "effective_at": "2026-12-18T16:37:04+00:00",
-        "average_stress": 54.0,
-        "maximum_stress": 54.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
-        "dominant_indicator": "reservas internacionales",
-        "dominant_entity": "",
-        "representative_source": "El País",
-        "representative_url": "https://elpais.bo/nacional/20261217_cedla-urge-tener-una-base-de-informacion-comun-para-debatir-la-estrategia-del-litio.html",
         "representative_tone": "neutral"
       },
       {
@@ -1247,12 +1199,268 @@
         "effective_at": "2026-12-18T12:39:54+00:00",
         "average_stress": 52.0,
         "maximum_stress": 52.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "inflación",
         "dominant_entity": "BCB",
         "representative_source": "Los Tiempos",
         "representative_url": "https://www.lostiempos.com/actualidad/economia/20261218/bolivia-sufre-contraccion-del-pib-del-195-pero-exportaciones-mejoran",
         "representative_tone": "favorable"
+      },
+      {
+        "event_id": "evt-7d8a798d793b",
+        "event_title": "El anta, el gigante silencioso que trabaja como jardinero del bosque",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-20T13:41:00+00:00",
+        "average_stress": 51.0,
+        "maximum_stress": 51.0,
+        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_indicator": "reservas internacionales",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/el-anta-el-gigante-silencioso-que-trabaja-como-jardinero-del-bosque",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-537f36e54b1c",
+        "event_title": "Ministro estima iniciar las negociaciones por el incremento salarial a partir de enero",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"Unitel\"]",
+        "effective_at": "2026-12-20T15:17:19+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Producción, inversión y régimen cambiario",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/ministro-estima-iniciar-las-negociaciones-por-el-incremento-salarial-a-partir-de-enero-CA25614503",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-3a61e0146c70",
+        "event_title": "Gobierno añade un párrafo al Decreto 5716 y habilita la revisión de costos para actualizar el precio del diésel",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"Unitel\"]",
+        "effective_at": "2026-12-20T15:17:19+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/gobierno-anade-un-parrafo-al-decreto-5716-y-habilita-la-revision-de-costos-para-actualizar-el-precio-del-diesel-KA25613382",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-84bae0c25891",
+        "event_title": "“Es la respuesta al compromiso asumido con los transportistas”, dice vocero sobre modificación en el DS 5716",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"Unitel\"]",
+        "effective_at": "2026-12-20T15:17:19+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/es-la-respuesta-al-compromiso-asumido-con-los-transportistas-dice-vocero-sobre-modificacion-en-el-ds-5716-JA25618616",
+        "representative_tone": "favorable"
+      },
+      {
+        "event_id": "evt-f828cc0ef700",
+        "event_title": "El plazo para cumplir la Inspección técnica vehicular sin multas termina el domingo, ¿se ampliará?",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"Unitel\"]",
+        "effective_at": "2026-12-20T15:17:18+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/el-plazo-para-cumplir-la-inspeccion-tecnica-vehicular-sin-multas-termina-el-domingo-se-ampliara-ID25621191",
+        "representative_tone": "desfavorable"
+      },
+      {
+        "event_id": "evt-3190d1f3efcc",
+        "event_title": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El Deber\"]",
+        "effective_at": "2026-12-20T15:17:12+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "YPFB",
+        "representative_source": "El Deber",
+        "representative_url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-e06aa4d05e49",
+        "event_title": "Silva: “Bolivia tiene una oportunidad de recuperar terreno en los mercados de carbono”",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"El Deber\"]",
+        "effective_at": "2026-12-20T15:17:11+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_indicator": "tipo de cambio",
+        "dominant_entity": "",
+        "representative_source": "El Deber",
+        "representative_url": "https://eldeber.com.bo/economia/silva-bolivia-tiene-oportunidad-recuperar-terreno-mercados-carbono_1797635217",
+        "representative_tone": "favorable"
+      },
+      {
+        "event_id": "evt-8fa9c1cf753d",
+        "event_title": "¿USAS SERVICIOS FINANCIEROS DIGITALES? CONOCE LAS 36 FINTECH EN PROCESO DE REGULACIÓN DE ASFI | ASFI",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ASFI\"]",
+        "effective_at": "2026-12-20T15:16:49+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "BCB",
+        "representative_source": "ASFI",
+        "representative_url": "https://www.asfi.gob.bo/node/1477",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-976e7a723a23",
+        "event_title": "¿CÓMO SABER SI UNA APP O PLATAFORMA FINANCIERA ESTÁ AUTORIZADA POR ASFI? | ASFI",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ASFI\"]",
+        "effective_at": "2026-12-20T15:16:49+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "ASFI",
+        "representative_source": "ASFI",
+        "representative_url": "https://www.asfi.gob.bo/node/1478",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-8fe1e6cd53d2",
+        "event_title": "¿TIENES UN CRÉDITO EN DÓLARES? LA RESOLUCIÓN 416 NO FIJA EL PAGO A Bs 6,96 PARA TODOS LOS CONTRATOS ANTERIORES AL 26 DE JUNIO | ASFI",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ASFI\"]",
+        "effective_at": "2026-12-20T15:16:48+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "tipo de cambio",
+        "dominant_entity": "ASFI",
+        "representative_source": "ASFI",
+        "representative_url": "https://www.asfi.gob.bo/node/1479",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-e7efa28b9963",
+        "event_title": "Cajeros automáticos para personas con discapacidad | ASFI",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ASFI\"]",
+        "effective_at": "2026-12-20T15:16:46+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "ASFI",
+        "representative_source": "ASFI",
+        "representative_url": "https://www.asfi.gob.bo/la/cajeros-automaticos-para-personas-discapacidad",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-d4e7a02c26a6",
+        "event_title": "Derechos del Consumidor Financiero | ASFI",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ASFI\"]",
+        "effective_at": "2026-12-20T15:16:45+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "ASFI",
+        "representative_source": "ASFI",
+        "representative_url": "https://www.asfi.gob.bo/la/derechos-del-consumidor-financiero",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-501adf06f48d",
+        "event_title": "Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-20T01:41:14+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/sucre-investigan-a-dos-personas-por-acopio-de-mas-de-8-000-litros-de-gasolina-con-destino-a-potosi",
+        "representative_tone": "desfavorable"
+      },
+      {
+        "event_id": "evt-f85a37320466",
+        "event_title": "Carretera Santa Cruz–Abapó prevé una inversión de Bs 5 millones para su conservación",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-20T00:01:57+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
+        "dominant_indicator": "",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/carretera-santa-cruz-abapo-preve-una-inversion-de-bs-5-millones-para-su-conservacion",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-cc1157e4d95f",
+        "event_title": "Decomisan más de 250 litros de gasolina comercializados sin autorización en San Julián",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-19T22:36:45+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/decomisan-mas-de-250-litros-de-gasolina-comercializados-sin-autorizacion-en-san-julian",
+        "representative_tone": "neutral"
+      },
+      {
+        "event_id": "evt-b02234d19b13",
+        "event_title": "Convierten en Sucre el primer micro de transporte público de diésel a GNV",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"ABI\"]",
+        "effective_at": "2026-12-19T15:51:28+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
+        "dominant_indicator": "combustibles",
+        "dominant_entity": "",
+        "representative_source": "ABI",
+        "representative_url": "https://abi.bo/convierten-en-sucre-el-primer-micro-de-transporte-publico-de-diesel-a-gnv",
+        "representative_tone": "neutral"
       },
       {
         "event_id": "evt-4671d7766210",
@@ -1263,27 +1471,11 @@
         "effective_at": "2026-12-19T15:02:31+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "combustibles",
         "dominant_entity": "BID",
         "representative_source": "El País",
         "representative_url": "https://elpais.bo/nacional/20261217_chile-preve-vender-energia-renovable-a-bolivia.html",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-9f2d8c192f37",
-        "event_title": "Ministro estima iniciar las negociaciones por el incremento salarial a partir de enero",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"Unitel\"]",
-        "effective_at": "2026-12-19T15:02:18+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
-        "dominant_indicator": "combustibles",
-        "dominant_entity": "",
-        "representative_source": "Unitel",
-        "representative_url": "https://unitel.bo/noticias/economia/ministro-estima-iniciar-las-negociaciones-por-el-incremento-salarial-a-partir-de-enero-CA25614503",
         "representative_tone": "neutral"
       },
       {
@@ -1335,83 +1527,19 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-2d2e014f64a9",
-        "event_title": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-19T15:02:09+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
-        "dominant_indicator": "combustibles",
-        "dominant_entity": "YPFB",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-5552cb98e272",
-        "event_title": "Silva: “Bolivia tiene una oportunidad de recuperar terreno en los mercados de carbono”",
+        "event_id": "evt-4150397b88bb",
+        "event_title": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"El Deber\"]",
         "effective_at": "2026-12-19T15:02:08+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
-        "dominant_indicator": "tipo de cambio",
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+        "dominant_indicator": "combustibles",
         "dominant_entity": "",
         "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/silva-bolivia-tiene-oportunidad-recuperar-terreno-mercados-carbono_1797635217",
-        "representative_tone": "favorable"
-      },
-      {
-        "event_id": "evt-8d9c6a563d7d",
-        "event_title": "¿TIENES UN CRÉDITO EN DÓLARES? LA RESOLUCIÓN 416 NO FIJA EL PAGO A Bs 6,96 PARA TODOS LOS CONTRATOS ANTERIORES AL 26 DE JUNIO | ASFI",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"ASFI\"]",
-        "effective_at": "2026-12-19T15:01:53+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "tipo de cambio",
-        "dominant_entity": "ASFI",
-        "representative_source": "ASFI",
-        "representative_url": "https://www.asfi.gob.bo/node/1479",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-dfba011dd894",
-        "event_title": "Cajeros automáticos para personas con discapacidad | ASFI",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"ASFI\"]",
-        "effective_at": "2026-12-19T15:01:50+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "ASFI",
-        "representative_source": "ASFI",
-        "representative_url": "https://www.asfi.gob.bo/la/cajeros-automaticos-para-personas-discapacidad",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-b229eeb8ddf9",
-        "event_title": "Derechos del Consumidor Financiero | ASFI",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"ASFI\"]",
-        "effective_at": "2026-12-19T15:01:49+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "ASFI",
-        "representative_source": "ASFI",
-        "representative_url": "https://www.asfi.gob.bo/la/derechos-del-consumidor-financiero",
+        "representative_url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
         "representative_tone": "neutral"
       },
       {
@@ -1455,7 +1583,7 @@
         "effective_at": "2026-12-18T16:37:03+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "",
         "dominant_entity": "Aduana Nacional",
         "representative_source": "El País",
@@ -1503,7 +1631,7 @@
         "effective_at": "2026-12-18T16:36:57+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+        "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
         "dominant_indicator": "",
         "dominant_entity": "MEFP",
         "representative_source": "Unitel",
@@ -1567,7 +1695,7 @@
         "effective_at": "2026-12-17T18:50:24+00:00",
         "average_stress": 50.0,
         "maximum_stress": 50.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
         "dominant_indicator": "",
         "dominant_entity": "BID",
         "representative_source": "ABI",
@@ -1591,6 +1719,22 @@
         "representative_tone": "neutral"
       },
       {
+        "event_id": "evt-15c8b85ed072",
+        "event_title": "Estas son 10 recomendaciones de la banca para evitar estafas digitales",
+        "documents": 1,
+        "unique_sources": 1,
+        "sources": "[\"Unitel\"]",
+        "effective_at": "2026-12-17T15:51:59+00:00",
+        "average_stress": 50.0,
+        "maximum_stress": 50.0,
+        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_indicator": "sistema financiero",
+        "dominant_entity": "",
+        "representative_source": "Unitel",
+        "representative_url": "https://unitel.bo/noticias/economia/estas-son-10-recomendaciones-de-la-banca-para-evitar-estafas-digitales-HG25543567",
+        "representative_tone": "neutral"
+      },
+      {
         "event_id": "evt-446c53e6c280",
         "event_title": "Chile ofrece a Bolivia excedentes de energía limpia y mantiene el gas en su agenda",
         "documents": 1,
@@ -1607,60 +1751,12 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-41c38a2a5332",
-        "event_title": "La Paz suma 56% de cotizantes, pero recauda el 83% del total",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El País\"]",
-        "effective_at": "2026-12-16T19:35:59+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
-        "dominant_indicator": "empleo",
-        "dominant_entity": "",
-        "representative_source": "El País",
-        "representative_url": "https://elpais.bo/nacional/20261212_la-paz-suma-56-de-cotizantes-pero-recauda-el-83-del-total.html",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-ca13e1566634",
-        "event_title": "Bolivia y Chile inician diálogo público - privado para la integración energética",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"Los Tiempos\"]",
-        "effective_at": "2026-12-16T17:36:19+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
-        "dominant_indicator": "combustibles",
-        "dominant_entity": "",
-        "representative_source": "Los Tiempos",
-        "representative_url": "https://www.lostiempos.com/actualidad/economia/20261216/bolivia-chile-inician-dialogo-publico-privado-integracion-energetica",
-        "representative_tone": "favorable"
-      },
-      {
-        "event_id": "evt-77670d2e6399",
-        "event_title": "BCB devuelve $us 30,1 millones a entidades financieras para la devolución de depósitos de hasta $us 50.000",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"Los Tiempos\"]",
-        "effective_at": "2026-12-16T15:40:48+00:00",
-        "average_stress": 50.0,
-        "maximum_stress": 50.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "sistema financiero",
-        "dominant_entity": "BCB",
-        "representative_source": "Los Tiempos",
-        "representative_url": "https://www.lostiempos.com/actualidad/economia/20261216/bcb-devuelve-us-301-millones-entidades-financieras-devolucion-depositos",
-        "representative_tone": "neutral"
-      },
-      {
-        "event_id": "evt-adf53df9e556",
+        "event_id": "evt-902a40c68f28",
         "event_title": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
         "documents": 1,
         "unique_sources": 1,
         "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-19T15:02:08+00:00",
+        "effective_at": "2026-12-20T15:17:11+00:00",
         "average_stress": 46.0,
         "maximum_stress": 46.0,
         "dominant_topic": "Producción, inversión y régimen cambiario",
@@ -1684,22 +1780,6 @@
         "dominant_entity": "",
         "representative_source": "El Deber",
         "representative_url": "https://eldeber.com.bo/dinero/tenemos-plan-inversion-alrededor-bs-10-millones-afirma-raul-strauss-gerente-fexpocruz_1797455428",
-        "representative_tone": "favorable"
-      },
-      {
-        "event_id": "evt-307d3a6e5403",
-        "event_title": "Celebran los resultados económicos de Entel en 2026",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"Los Tiempos\"]",
-        "effective_at": "2026-12-17T03:08:10+00:00",
-        "average_stress": 46.0,
-        "maximum_stress": 46.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
-        "dominant_indicator": "",
-        "dominant_entity": "",
-        "representative_source": "Los Tiempos",
-        "representative_url": "https://www.lostiempos.com/actualidad/economia/20261216/celebran-resultados-economicos-entel-2026",
         "representative_tone": "favorable"
       },
       {
@@ -1743,7 +1823,7 @@
         "effective_at": "2026-12-18T02:45:45+00:00",
         "average_stress": 42.0,
         "maximum_stress": 42.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
+        "dominant_topic": "Precios, alimentos y servicios básicos",
         "dominant_indicator": "tipo de cambio",
         "dominant_entity": "BID",
         "representative_source": "ABI",
@@ -1783,22 +1863,6 @@
         "representative_tone": "neutral"
       },
       {
-        "event_id": "evt-5a0b74ba263d",
-        "event_title": "Cepal reduce al 0,2% la previsión de crecimiento de Bolivia para 2026, la más baja entre los países con cifras positivas",
-        "documents": 1,
-        "unique_sources": 1,
-        "sources": "[\"El Deber\"]",
-        "effective_at": "2026-12-16T19:35:45+00:00",
-        "average_stress": 28.0,
-        "maximum_stress": 28.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
-        "dominant_indicator": "inflación",
-        "dominant_entity": "",
-        "representative_source": "El Deber",
-        "representative_url": "https://eldeber.com.bo/economia/cepal-reduce-0-2-prevision-crecimiento-bolivia-2026-baja-paises-cifras-positivas_1797434033",
-        "representative_tone": "desfavorable"
-      },
-      {
         "event_id": "evt-39867255a677",
         "event_title": "Estrategia País: Acuerdo entre Bolivia y el BID fija tres áreas prioritarias de cara al 2030",
         "documents": 1,
@@ -1807,7 +1871,7 @@
         "effective_at": "2026-12-17T15:51:59+00:00",
         "average_stress": 26.0,
         "maximum_stress": 26.0,
-        "dominant_topic": "Producción, inversión y régimen cambiario",
+        "dominant_topic": "Precios, alimentos y servicios básicos",
         "dominant_indicator": "reservas internacionales",
         "dominant_entity": "FMI",
         "representative_source": "Unitel",
@@ -1823,7 +1887,7 @@
         "effective_at": "2026-12-17T15:51:59+00:00",
         "average_stress": 16.0,
         "maximum_stress": 16.0,
-        "dominant_topic": "Comercio exterior, desarrollo y empresas",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "combustibles",
         "dominant_entity": "",
         "representative_source": "Unitel",
@@ -1839,7 +1903,7 @@
         "effective_at": "2026-12-17T15:52:33+00:00",
         "average_stress": 0.0,
         "maximum_stress": 0.0,
-        "dominant_topic": "Precios, alimentos y servicios básicos",
+        "dominant_topic": "Sector productivo, automotor y actividad empresarial",
         "dominant_indicator": "litio",
         "dominant_entity": "",
         "representative_source": "El País",
@@ -1849,22 +1913,6 @@
     ]
   },
   "top_economic_events": [
-    {
-      "event_id": "evt-ce69954b7e0d",
-      "event_title": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
-      "documents": 4,
-      "unique_sources": 3,
-      "sources": "[\"ABI\", \"El Deber\", \"Unitel\"]",
-      "effective_at": "2026-12-19T15:02:18+00:00",
-      "average_stress": 50.0,
-      "maximum_stress": 50.0,
-      "dominant_topic": "Sector productivo, automotor y actividad empresarial",
-      "dominant_indicator": "combustibles",
-      "dominant_entity": "",
-      "representative_source": "El Deber",
-      "representative_url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
-      "representative_tone": "neutral"
-    },
     {
       "event_id": "evt-4826dc243e28",
       "event_title": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
@@ -1882,22 +1930,6 @@
       "representative_tone": "neutral"
     },
     {
-      "event_id": "evt-6bd336f4e8fb",
-      "event_title": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
-      "documents": 3,
-      "unique_sources": 2,
-      "sources": "[\"El Deber\", \"Los Tiempos\"]",
-      "effective_at": "2026-12-17T13:40:28+00:00",
-      "average_stress": 60.67,
-      "maximum_stress": 78.0,
-      "dominant_topic": "Comercio exterior, desarrollo y empresas",
-      "dominant_indicator": "sistema financiero",
-      "dominant_entity": "ASFI",
-      "representative_source": "El Deber",
-      "representative_url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657",
-      "representative_tone": "neutral"
-    },
-    {
       "event_id": "evt-a95caeaa98e1",
       "event_title": "Bolivia cierra el año con superávit comercial de $us 2.300 millones",
       "documents": 3,
@@ -1906,7 +1938,7 @@
       "effective_at": "2026-12-18T16:36:50+00:00",
       "average_stress": 47.0,
       "maximum_stress": 58.0,
-      "dominant_topic": "Comercio exterior, desarrollo y empresas",
+      "dominant_topic": "Sector productivo, automotor y actividad empresarial",
       "dominant_indicator": "déficit fiscal",
       "dominant_entity": "INE",
       "representative_source": "El Deber",
@@ -1922,7 +1954,7 @@
       "effective_at": "2026-12-19T15:02:32+00:00",
       "average_stress": 38.33,
       "maximum_stress": 47.0,
-      "dominant_topic": "Comercio exterior, desarrollo y empresas",
+      "dominant_topic": "Sector productivo, automotor y actividad empresarial",
       "dominant_indicator": "tipo de cambio",
       "dominant_entity": "",
       "representative_source": "El País",
@@ -1930,19 +1962,19 @@
       "representative_tone": "favorable"
     },
     {
-      "event_id": "evt-21742ea796a6",
-      "event_title": "Cuatro entidades activan campaña tras 2.229 reclamos de fraude digital",
+      "event_id": "evt-ebd405f9ab3b",
+      "event_title": "Vocero sobre la subvención de la gasolina y el gas: “Tomamos las previsiones para que ese tema no esté en agenda”",
       "documents": 2,
       "unique_sources": 2,
-      "sources": "[\"El Deber\", \"Los Tiempos\"]",
-      "effective_at": "2026-12-17T15:51:37+00:00",
-      "average_stress": 48.0,
+      "sources": "[\"ABI\", \"Unitel\"]",
+      "effective_at": "2026-12-20T15:17:18+00:00",
+      "average_stress": 53.0,
       "maximum_stress": 56.0,
-      "dominant_topic": "Comercio exterior, desarrollo y empresas",
-      "dominant_indicator": "sistema financiero",
-      "dominant_entity": "ASFI",
-      "representative_source": "El Deber",
-      "representative_url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
+      "dominant_topic": "Producción, inversión y régimen cambiario",
+      "dominant_indicator": "combustibles",
+      "dominant_entity": "FMI",
+      "representative_source": "Unitel",
+      "representative_url": "https://unitel.bo/noticias/economia/vocero-sobre-la-subvencion-de-la-gasolina-y-el-gas-tomamos-las-previsiones-para-que-ese-tema-no-este-en-agenda-DD25621471",
       "representative_tone": "neutral"
     },
     {
@@ -1954,7 +1986,7 @@
       "effective_at": "2026-12-18T20:47:26+00:00",
       "average_stress": 50.0,
       "maximum_stress": 50.0,
-      "dominant_topic": "Precios, alimentos y servicios básicos",
+      "dominant_topic": "Política fiscal, gestión pública y sistema financiero",
       "dominant_indicator": "combustibles",
       "dominant_entity": "YPFB",
       "representative_source": "ABI",
@@ -1962,44 +1994,12 @@
       "representative_tone": "favorable"
     },
     {
-      "event_id": "evt-829a43648fa8",
-      "event_title": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
-      "documents": 2,
-      "unique_sources": 1,
-      "sources": "[\"El Deber\"]",
-      "effective_at": "2026-12-18T16:36:50+00:00",
-      "average_stress": 55.0,
-      "maximum_stress": 55.0,
-      "dominant_topic": "Sector productivo, automotor y actividad empresarial",
-      "dominant_indicator": "tipo de cambio",
-      "dominant_entity": "BCB",
-      "representative_source": "El Deber",
-      "representative_url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
-      "representative_tone": "desfavorable"
-    },
-    {
-      "event_id": "evt-124effe02772",
-      "event_title": "Asoban advierte que los usuarios son el eslabón más vulnerable frente a las estafas digitales",
-      "documents": 2,
-      "unique_sources": 1,
-      "sources": "[\"Unitel\"]",
-      "effective_at": "2026-12-17T15:51:59+00:00",
-      "average_stress": 52.5,
-      "maximum_stress": 55.0,
-      "dominant_topic": "Comercio exterior, desarrollo y empresas",
-      "dominant_indicator": "sistema financiero",
-      "dominant_entity": "",
-      "representative_source": "Unitel",
-      "representative_url": "https://unitel.bo/noticias/economia/asoban-advierte-que-los-usuarios-son-el-eslabon-mas-vulnerable-frente-a-las-estafas-digitales-KG25543229",
-      "representative_tone": "neutral"
-    },
-    {
-      "event_id": "evt-4aeb88acc560",
+      "event_id": "evt-1e167d449bdc",
       "event_title": "¿QUÉ CAMBIA CON LOS NUEVOS LÍMITES DE TASAS DE INTERÉS PARA CRÉDITOS PRODUCTIVOS? | ASFI",
       "documents": 2,
       "unique_sources": 1,
       "sources": "[\"ASFI\"]",
-      "effective_at": "2026-12-18T16:36:37+00:00",
+      "effective_at": "2026-12-20T15:16:47+00:00",
       "average_stress": 50.0,
       "maximum_stress": 50.0,
       "dominant_topic": "Comercio exterior, desarrollo y empresas",
@@ -2008,16 +2008,80 @@
       "representative_source": "ASFI",
       "representative_url": "https://www.asfi.gob.bo/node/1497",
       "representative_tone": "neutral"
+    },
+    {
+      "event_id": "evt-3d7b95761344",
+      "event_title": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+      "documents": 2,
+      "unique_sources": 1,
+      "sources": "[\"ABI\"]",
+      "effective_at": "2026-12-19T14:42:34+00:00",
+      "average_stress": 50.0,
+      "maximum_stress": 50.0,
+      "dominant_topic": "Tipo de cambio, divisas y abastecimiento de combustibles",
+      "dominant_indicator": "combustibles",
+      "dominant_entity": "",
+      "representative_source": "ABI",
+      "representative_url": "https://abi.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel",
+      "representative_tone": "neutral"
+    },
+    {
+      "event_id": "evt-7e0726939dc3",
+      "event_title": "¿Quién es Pablo Camacho, el nuevo ministro de Trabajo?",
+      "documents": 2,
+      "unique_sources": 1,
+      "sources": "[\"Unitel\"]",
+      "effective_at": "2026-12-17T15:51:59+00:00",
+      "average_stress": 46.0,
+      "maximum_stress": 46.0,
+      "dominant_topic": "Precios, alimentos y servicios básicos",
+      "dominant_indicator": "empleo",
+      "dominant_entity": "",
+      "representative_source": "Unitel",
+      "representative_url": "https://unitel.bo/noticias/economia/quien-es-pablo-camacho-el-nuevo-ministro-de-trabajo-FG25545440",
+      "representative_tone": "neutral"
+    },
+    {
+      "event_id": "evt-2202c0e6c3d8",
+      "event_title": "Ministro de Economía estima cerrar el año con 7,5% de déficit fiscal, menos de lo proyectado en el PGE reformulado",
+      "documents": 1,
+      "unique_sources": 1,
+      "sources": "[\"Unitel\"]",
+      "effective_at": "2026-12-20T15:17:19+00:00",
+      "average_stress": 94.0,
+      "maximum_stress": 94.0,
+      "dominant_topic": "Producción, inversión y régimen cambiario",
+      "dominant_indicator": "inflación",
+      "dominant_entity": "BCB",
+      "representative_source": "Unitel",
+      "representative_url": "https://unitel.bo/noticias/economia/ministro-de-economia-estima-cerrar-el-ano-con-75-de-deficit-fiscal-menos-de-lo-proyectado-en-el-pge-reformulado-IA25610293",
+      "representative_tone": "desfavorable"
+    },
+    {
+      "event_id": "evt-85cdd082f18a",
+      "event_title": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
+      "documents": 1,
+      "unique_sources": 1,
+      "sources": "[\"El Deber\"]",
+      "effective_at": "2026-12-20T15:17:11+00:00",
+      "average_stress": 88.0,
+      "maximum_stress": 88.0,
+      "dominant_topic": "Sector productivo, automotor y actividad empresarial",
+      "dominant_indicator": "tipo de cambio",
+      "dominant_entity": "",
+      "representative_source": "El Deber",
+      "representative_url": "https://eldeber.com.bo/economia/compras-medicamentos-nacionales-caen-7-9-industria-alerta-crisis-2027_1797718894",
+      "representative_tone": "desfavorable"
     }
   ],
   "optimism_index": {
-    "score": 62.05,
+    "score": 59.41,
     "level": "moderado",
     "interpretation": "Existen señales favorables, aunque conviven con presión e incertidumbre económica.",
     "components": {
-      "lexical_component": 81.9,
-      "favorable_percentage": 24.42,
-      "low_stress_percentage": 83.72
+      "lexical_component": 76.08,
+      "favorable_percentage": 23.81,
+      "low_stress_percentage": 86.9
     },
     "weights": {
       "lexical_component": 0.5,
@@ -2027,18 +2091,18 @@
     "disclaimer": "Indicador experimental basado en señales lingüísticas del corpus. No representa una medición macroeconómica oficial."
   },
   "optimism_signals": {
-    "producción": 76,
-    "crecimiento": 52,
-    "desarrollo": 38,
+    "producción": 79,
+    "crecimiento": 42,
+    "desarrollo": 37,
     "incremento": 34,
-    "financiamiento": 34,
-    "empleo": 25,
-    "inversión": 25,
-    "abastecimiento": 19,
+    "financiamiento": 28,
+    "abastecimiento": 24,
+    "inversión": 23,
     "exportaciones": 18,
     "superávit": 14,
-    "recuperación": 13,
-    "capital": 8,
+    "recuperación": 11,
+    "empleo": 10,
+    "capital": 7,
     "cooperación": 7,
     "estabilidad": 6,
     "industrialización": 3
@@ -2047,328 +2111,328 @@
     "window_hours": 72,
     "topics": [
       {
-        "name": "Comercio exterior, desarrollo y empresas",
-        "score": 60.26,
-        "current_count": 28,
-        "previous_count": 15,
-        "unique_sources": 6,
-        "average_age_hours": 36.45,
-        "average_stress": 50.21,
+        "name": "Política fiscal, gestión pública y sistema financiero",
+        "score": 57.04,
+        "current_count": 14,
+        "previous_count": 0,
+        "unique_sources": 4,
+        "average_age_hours": 31.58,
+        "average_stress": 51.79,
         "momentum": "emergente",
-        "momentum_ratio": 1.81
-      },
-      {
-        "name": "Precios, alimentos y servicios básicos",
-        "score": 57.76,
-        "current_count": 23,
-        "previous_count": 14,
-        "unique_sources": 6,
-        "average_age_hours": 30.26,
-        "average_stress": 47.65,
-        "momentum": "emergente",
-        "momentum_ratio": 1.6
-      },
-      {
-        "name": "Producción, inversión y régimen cambiario",
-        "score": 52.71,
-        "current_count": 16,
-        "previous_count": 14,
-        "unique_sources": 5,
-        "average_age_hours": 32.01,
-        "average_stress": 52.12,
-        "momentum": "estable",
-        "momentum_ratio": 1.13
+        "momentum_ratio": 15.0
       },
       {
         "name": "Tipo de cambio, divisas y abastecimiento de combustibles",
-        "score": 49.6,
-        "current_count": 4,
-        "previous_count": 1,
+        "score": 52.46,
+        "current_count": 10,
+        "previous_count": 2,
         "unique_sources": 3,
-        "average_age_hours": 29.41,
-        "average_stress": 60.0,
+        "average_age_hours": 20.28,
+        "average_stress": 52.3,
         "momentum": "emergente",
-        "momentum_ratio": 2.5
-      },
-      {
-        "name": "Política fiscal, gestión pública y sistema financiero",
-        "score": 48.02,
-        "current_count": 6,
-        "previous_count": 3,
-        "unique_sources": 3,
-        "average_age_hours": 4.03,
-        "average_stress": 52.67,
-        "momentum": "emergente",
-        "momentum_ratio": 1.75
+        "momentum_ratio": 3.67
       },
       {
         "name": "Sector productivo, automotor y actividad empresarial",
-        "score": 47.39,
-        "current_count": 9,
+        "score": 52.3,
+        "current_count": 17,
+        "previous_count": 13,
+        "unique_sources": 5,
+        "average_age_hours": 45.15,
+        "average_stress": 48.29,
+        "momentum": "estable",
+        "momentum_ratio": 1.29
+      },
+      {
+        "name": "Comercio exterior, desarrollo y empresas",
+        "score": 51.25,
+        "current_count": 15,
+        "previous_count": 13,
+        "unique_sources": 4,
+        "average_age_hours": 17.62,
+        "average_stress": 54.4,
+        "momentum": "estable",
+        "momentum_ratio": 1.14
+      },
+      {
+        "name": "Producción, inversión y régimen cambiario",
+        "score": 51.02,
+        "current_count": 11,
         "previous_count": 5,
-        "unique_sources": 3,
-        "average_age_hours": 14.42,
-        "average_stress": 53.11,
+        "unique_sources": 4,
+        "average_age_hours": 31.63,
+        "average_stress": 51.73,
         "momentum": "emergente",
-        "momentum_ratio": 1.67
+        "momentum_ratio": 2.0
+      },
+      {
+        "name": "Precios, alimentos y servicios básicos",
+        "score": 46.5,
+        "current_count": 17,
+        "previous_count": 15,
+        "unique_sources": 4,
+        "average_age_hours": 50.75,
+        "average_stress": 47.18,
+        "momentum": "estable",
+        "momentum_ratio": 1.12
       }
     ],
     "indicators": [
       {
-        "name": "sistema financiero",
-        "score": 62.86,
-        "current_count": 36,
-        "previous_count": 23,
-        "unique_sources": 6,
-        "average_age_hours": 34.72,
-        "average_stress": 53.17,
+        "name": "combustibles",
+        "score": 64.03,
+        "current_count": 31,
+        "previous_count": 14,
+        "unique_sources": 5,
+        "average_age_hours": 30.19,
+        "average_stress": 52.42,
         "momentum": "emergente",
-        "momentum_ratio": 1.54
+        "momentum_ratio": 2.13
       },
       {
         "name": "importaciones",
-        "score": 61.25,
-        "current_count": 16,
-        "previous_count": 5,
+        "score": 62.61,
+        "current_count": 18,
+        "previous_count": 2,
         "unique_sources": 5,
-        "average_age_hours": 16.18,
-        "average_stress": 50.19,
+        "average_age_hours": 33.26,
+        "average_stress": 52.28,
         "momentum": "emergente",
-        "momentum_ratio": 2.83
-      },
-      {
-        "name": "combustibles",
-        "score": 58.48,
-        "current_count": 25,
-        "previous_count": 21,
-        "unique_sources": 5,
-        "average_age_hours": 18.82,
-        "average_stress": 51.24,
-        "momentum": "estable",
-        "momentum_ratio": 1.18
+        "momentum_ratio": 6.33
       },
       {
         "name": "hidrocarburos",
-        "score": 58.23,
-        "current_count": 19,
-        "previous_count": 11,
-        "unique_sources": 5,
-        "average_age_hours": 21.03,
-        "average_stress": 51.32,
-        "momentum": "emergente",
-        "momentum_ratio": 1.67
-      },
-      {
-        "name": "tipo de cambio",
-        "score": 55.7,
+        "score": 61.99,
         "current_count": 20,
-        "previous_count": 17,
-        "unique_sources": 6,
-        "average_age_hours": 23.79,
-        "average_stress": 52.95,
-        "momentum": "estable",
-        "momentum_ratio": 1.17
+        "previous_count": 5,
+        "unique_sources": 5,
+        "average_age_hours": 36.71,
+        "average_stress": 51.25,
+        "momentum": "emergente",
+        "momentum_ratio": 3.5
       },
       {
         "name": "reservas internacionales",
-        "score": 53.83,
-        "current_count": 12,
-        "previous_count": 8,
+        "score": 59.61,
+        "current_count": 13,
+        "previous_count": 3,
         "unique_sources": 5,
-        "average_age_hours": 23.51,
-        "average_stress": 51.92,
+        "average_age_hours": 35.04,
+        "average_stress": 51.85,
+        "momentum": "emergente",
+        "momentum_ratio": 3.5
+      },
+      {
+        "name": "sistema financiero",
+        "score": 58.05,
+        "current_count": 29,
+        "previous_count": 27,
+        "unique_sources": 6,
+        "average_age_hours": 32.26,
+        "average_stress": 51.17,
         "momentum": "estable",
-        "momentum_ratio": 1.44
+        "momentum_ratio": 1.07
+      },
+      {
+        "name": "tipo de cambio",
+        "score": 57.18,
+        "current_count": 20,
+        "previous_count": 12,
+        "unique_sources": 6,
+        "average_age_hours": 35.06,
+        "average_stress": 54.6,
+        "momentum": "emergente",
+        "momentum_ratio": 1.62
+      },
+      {
+        "name": "inflación",
+        "score": 51.48,
+        "current_count": 6,
+        "previous_count": 1,
+        "unique_sources": 4,
+        "average_age_hours": 44.48,
+        "average_stress": 54.67,
+        "momentum": "emergente",
+        "momentum_ratio": 3.5
+      },
+      {
+        "name": "déficit fiscal",
+        "score": 49.67,
+        "current_count": 9,
+        "previous_count": 4,
+        "unique_sources": 4,
+        "average_age_hours": 36.31,
+        "average_stress": 52.0,
+        "momentum": "emergente",
+        "momentum_ratio": 2.0
       },
       {
         "name": "balanza comercial",
-        "score": 52.16,
+        "score": 49.13,
         "current_count": 4,
         "previous_count": 0,
         "unique_sources": 3,
-        "average_age_hours": 24.32,
+        "average_age_hours": 48.57,
         "average_stress": 48.25,
         "momentum": "emergente",
         "momentum_ratio": 5.0
       },
       {
-        "name": "salarios",
-        "score": 51.62,
-        "current_count": 7,
-        "previous_count": 2,
-        "unique_sources": 4,
-        "average_age_hours": 34.18,
-        "average_stress": 55.57,
-        "momentum": "emergente",
-        "momentum_ratio": 2.67
-      },
-      {
-        "name": "inflación",
-        "score": 51.17,
-        "current_count": 7,
-        "previous_count": 2,
-        "unique_sources": 4,
-        "average_age_hours": 30.47,
-        "average_stress": 50.86,
-        "momentum": "emergente",
-        "momentum_ratio": 2.67
-      },
-      {
-        "name": "producto interno bruto",
-        "score": 50.89,
+        "name": "exportaciones",
+        "score": 45.11,
         "current_count": 9,
-        "previous_count": 5,
+        "previous_count": 9,
         "unique_sources": 5,
-        "average_age_hours": 40.51,
-        "average_stress": 47.89,
-        "momentum": "emergente",
-        "momentum_ratio": 1.67
+        "average_age_hours": 53.4,
+        "average_stress": 40.56,
+        "momentum": "estable",
+        "momentum_ratio": 1.0
       }
     ],
     "entities": [
       {
         "name": "YPFB",
-        "score": 59.12,
+        "score": 58.79,
         "current_count": 10,
-        "previous_count": 3,
+        "previous_count": 1,
         "unique_sources": 5,
-        "average_age_hours": 15.7,
+        "average_age_hours": 37.52,
         "average_stress": 53.3,
         "momentum": "emergente",
-        "momentum_ratio": 2.75
+        "momentum_ratio": 5.5
       },
       {
-        "name": "ASFI",
-        "score": 55.26,
-        "current_count": 14,
-        "previous_count": 4,
+        "name": "FMI",
+        "score": 52.79,
+        "current_count": 10,
+        "previous_count": 2,
         "unique_sources": 4,
-        "average_age_hours": 32.6,
-        "average_stress": 54.5,
+        "average_age_hours": 42.86,
+        "average_stress": 45.1,
         "momentum": "emergente",
-        "momentum_ratio": 3.0
+        "momentum_ratio": 3.67
+      },
+      {
+        "name": "BCB",
+        "score": 52.56,
+        "current_count": 9,
+        "previous_count": 7,
+        "unique_sources": 5,
+        "average_age_hours": 24.54,
+        "average_stress": 57.78,
+        "momentum": "estable",
+        "momentum_ratio": 1.25
+      },
+      {
+        "name": "MEFP",
+        "score": 49.16,
+        "current_count": 4,
+        "previous_count": 1,
+        "unique_sources": 3,
+        "average_age_hours": 23.56,
+        "average_stress": 45.0,
+        "momentum": "emergente",
+        "momentum_ratio": 2.5
       },
       {
         "name": "Aduana Nacional",
-        "score": 51.36,
+        "score": 48.24,
         "current_count": 1,
         "previous_count": 0,
         "unique_sources": 1,
-        "average_age_hours": 22.64,
+        "average_age_hours": 46.89,
         "average_stress": 50.0,
         "momentum": "emergente",
         "momentum_ratio": 2.0
       },
       {
-        "name": "FMI",
-        "score": 51.27,
-        "current_count": 9,
-        "previous_count": 3,
-        "unique_sources": 4,
-        "average_age_hours": 26.04,
-        "average_stress": 43.89,
-        "momentum": "emergente",
-        "momentum_ratio": 2.5
-      },
-      {
-        "name": "MEFP",
-        "score": 48.53,
-        "current_count": 5,
-        "previous_count": 1,
+        "name": "ASFI",
+        "score": 48.23,
+        "current_count": 11,
+        "previous_count": 7,
         "unique_sources": 3,
-        "average_age_hours": 22.68,
-        "average_stress": 50.4,
+        "average_age_hours": 10.96,
+        "average_stress": 52.73,
         "momentum": "emergente",
-        "momentum_ratio": 3.0
+        "momentum_ratio": 1.5
       },
       {
-        "name": "BCB",
-        "score": 48.49,
-        "current_count": 10,
-        "previous_count": 8,
+        "name": "CAF",
+        "score": 47.78,
+        "current_count": 4,
+        "previous_count": 2,
         "unique_sources": 4,
-        "average_age_hours": 26.29,
-        "average_stress": 59.2,
-        "momentum": "estable",
-        "momentum_ratio": 1.22
+        "average_age_hours": 50.94,
+        "average_stress": 48.0,
+        "momentum": "emergente",
+        "momentum_ratio": 1.67
       },
       {
         "name": "IBCE",
-        "score": 46.19,
+        "score": 43.12,
         "current_count": 4,
         "previous_count": 2,
         "unique_sources": 3,
-        "average_age_hours": 23.33,
+        "average_age_hours": 47.58,
         "average_stress": 50.25,
         "momentum": "emergente",
         "momentum_ratio": 1.67
       },
       {
-        "name": "CAF",
-        "score": 44.68,
-        "current_count": 4,
-        "previous_count": 6,
-        "unique_sources": 4,
-        "average_age_hours": 26.69,
-        "average_stress": 48.0,
-        "momentum": "estable",
-        "momentum_ratio": 0.71
-      },
-      {
         "name": "BID",
-        "score": 42.47,
+        "score": 42.63,
         "current_count": 7,
-        "previous_count": 8,
+        "previous_count": 5,
         "unique_sources": 4,
-        "average_age_hours": 31.6,
+        "average_age_hours": 55.85,
         "average_stress": 45.43,
         "momentum": "estable",
-        "momentum_ratio": 0.89
+        "momentum_ratio": 1.33
       },
       {
         "name": "INE",
-        "score": 40.07,
+        "score": 39.08,
         "current_count": 3,
-        "previous_count": 3,
+        "previous_count": 2,
         "unique_sources": 2,
-        "average_age_hours": 23.56,
+        "average_age_hours": 47.81,
         "average_stress": 47.0,
         "momentum": "estable",
-        "momentum_ratio": 1.0
+        "momentum_ratio": 1.33
       }
     ],
     "top_topic": {
-      "name": "Comercio exterior, desarrollo y empresas",
-      "score": 60.26,
-      "current_count": 28,
-      "previous_count": 15,
-      "unique_sources": 6,
-      "average_age_hours": 36.45,
-      "average_stress": 50.21,
+      "name": "Política fiscal, gestión pública y sistema financiero",
+      "score": 57.04,
+      "current_count": 14,
+      "previous_count": 0,
+      "unique_sources": 4,
+      "average_age_hours": 31.58,
+      "average_stress": 51.79,
       "momentum": "emergente",
-      "momentum_ratio": 1.81
+      "momentum_ratio": 15.0
     },
     "top_indicator": {
-      "name": "sistema financiero",
-      "score": 62.86,
-      "current_count": 36,
-      "previous_count": 23,
-      "unique_sources": 6,
-      "average_age_hours": 34.72,
-      "average_stress": 53.17,
+      "name": "combustibles",
+      "score": 64.03,
+      "current_count": 31,
+      "previous_count": 14,
+      "unique_sources": 5,
+      "average_age_hours": 30.19,
+      "average_stress": 52.42,
       "momentum": "emergente",
-      "momentum_ratio": 1.54
+      "momentum_ratio": 2.13
     },
     "top_entity": {
       "name": "YPFB",
-      "score": 59.12,
+      "score": 58.79,
       "current_count": 10,
-      "previous_count": 3,
+      "previous_count": 1,
       "unique_sources": 5,
-      "average_age_hours": 15.7,
+      "average_age_hours": 37.52,
       "average_stress": 53.3,
       "momentum": "emergente",
-      "momentum_ratio": 2.75
+      "momentum_ratio": 5.5
     },
     "selection_policy": {
       "topics": {
@@ -2389,179 +2453,179 @@
     }
   },
   "daily_snapshot": {
-    "date": "2026-12-19",
-    "generated_at": "2026-12-19T15:15:37.887037+00:00",
-    "documents": 86,
-    "historical_documents": 2547,
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T15:30:39.113672+00:00",
+    "documents": 84,
+    "historical_documents": 2557,
     "operational_window_hours": 72,
     "pulsobo_index": 40.88,
     "pulsobo_level": "moderado",
-    "optimism_index": 62.05,
+    "optimism_index": 59.41,
     "optimism_level": "moderado",
-    "stress_average": 50.81,
-    "favorable_percentage": 24.42,
-    "neutral_percentage": 61.63,
-    "unfavorable_percentage": 13.95,
-    "top_topic": "Comercio exterior, desarrollo y empresas",
+    "stress_average": 50.67,
+    "favorable_percentage": 23.81,
+    "neutral_percentage": 61.9,
+    "unfavorable_percentage": 14.29,
+    "top_topic": "Política fiscal, gestión pública y sistema financiero",
     "top_entity": "YPFB",
-    "top_indicator": "sistema financiero",
-    "top_topic_score": 60.26,
+    "top_indicator": "combustibles",
+    "top_topic_score": 57.04,
     "top_topic_momentum": "emergente",
-    "top_entity_score": 59.12,
+    "top_entity_score": 58.79,
     "top_entity_momentum": "emergente",
-    "top_indicator_score": 62.86,
+    "top_indicator_score": 64.03,
     "top_indicator_momentum": "emergente",
     "top_topics": {
-      "Comercio exterior, desarrollo y empresas": 28,
-      "Precios, alimentos y servicios básicos": 23,
-      "Producción, inversión y régimen cambiario": 16,
-      "Sector productivo, automotor y actividad empresarial": 9,
-      "Política fiscal, gestión pública y sistema financiero": 6
+      "Sector productivo, automotor y actividad empresarial": 17,
+      "Precios, alimentos y servicios básicos": 17,
+      "Comercio exterior, desarrollo y empresas": 15,
+      "Política fiscal, gestión pública y sistema financiero": 14,
+      "Producción, inversión y régimen cambiario": 11
     },
     "top_entities": {
-      "ASFI": 14,
-      "BCB": 10,
+      "ASFI": 11,
+      "FMI": 10,
       "YPFB": 10,
-      "FMI": 9,
+      "BCB": 9,
       "BID": 7
     },
     "top_indicators": {
-      "sistema financiero": 36,
-      "combustibles": 25,
+      "combustibles": 31,
+      "sistema financiero": 29,
       "tipo de cambio": 20,
-      "hidrocarburos": 19,
-      "importaciones": 16
+      "hidrocarburos": 20,
+      "importaciones": 18
     },
     "top_optimism_signals": {
-      "producción": 76,
-      "crecimiento": 52,
-      "desarrollo": 38,
+      "producción": 79,
+      "crecimiento": 42,
+      "desarrollo": 37,
       "incremento": 34,
-      "financiamiento": 34
+      "financiamiento": 28
     },
-    "event_top_topic": "Precios, alimentos y servicios básicos",
+    "event_top_topic": "Sector productivo, automotor y actividad empresarial",
     "event_top_indicator": "combustibles",
     "event_top_entity": "YPFB",
-    "economic_events": 69,
-    "multi_source_events": 7
+    "economic_events": 73,
+    "multi_source_events": 5
   },
   "event_relevance_ranking": {
     "window_hours": 72,
     "ranking_unit": "economic_events",
     "topics": [
       {
-        "name": "Precios, alimentos y servicios básicos",
-        "score": 58.89,
-        "current_events": 21,
+        "name": "Sector productivo, automotor y actividad empresarial",
+        "score": 51.18,
+        "current_events": 13,
         "previous_events": 0,
-        "documents": 23,
-        "unique_sources": 6,
+        "documents": 17,
+        "unique_sources": 5,
         "average_age_hours": null,
-        "average_stress": 47.62,
+        "average_stress": 50.03,
         "momentum": "emergente",
-        "momentum_ratio": 22.0
+        "momentum_ratio": 14.0
+      },
+      {
+        "name": "Precios, alimentos y servicios básicos",
+        "score": 47.97,
+        "current_events": 16,
+        "previous_events": 0,
+        "documents": 17,
+        "unique_sources": 4,
+        "average_age_hours": null,
+        "average_stress": 47.25,
+        "momentum": "emergente",
+        "momentum_ratio": 17.0
       },
       {
         "name": "Comercio exterior, desarrollo y empresas",
-        "score": 58.33,
-        "current_events": 19,
-        "previous_events": 0,
-        "documents": 28,
-        "unique_sources": 6,
-        "average_age_hours": null,
-        "average_stress": 50.71,
-        "momentum": "emergente",
-        "momentum_ratio": 20.0
-      },
-      {
-        "name": "Producción, inversión y régimen cambiario",
-        "score": 52.18,
+        "score": 47.89,
         "current_events": 14,
         "previous_events": 0,
-        "documents": 16,
-        "unique_sources": 5,
+        "documents": 15,
+        "unique_sources": 4,
         "average_age_hours": null,
-        "average_stress": 52.62,
+        "average_stress": 54.71,
         "momentum": "emergente",
         "momentum_ratio": 15.0
       },
       {
         "name": "Política fiscal, gestión pública y sistema financiero",
-        "score": 40.38,
-        "current_events": 6,
+        "score": 47.2,
+        "current_events": 13,
         "previous_events": 0,
-        "documents": 6,
-        "unique_sources": 3,
+        "documents": 14,
+        "unique_sources": 4,
         "average_age_hours": null,
-        "average_stress": 52.67,
+        "average_stress": 51.92,
         "momentum": "emergente",
-        "momentum_ratio": 7.0
+        "momentum_ratio": 14.0
+      },
+      {
+        "name": "Producción, inversión y régimen cambiario",
+        "score": 45.57,
+        "current_events": 9,
+        "previous_events": 0,
+        "documents": 12,
+        "unique_sources": 4,
+        "average_age_hours": null,
+        "average_stress": 52.07,
+        "momentum": "emergente",
+        "momentum_ratio": 10.0
       },
       {
         "name": "Tipo de cambio, divisas y abastecimiento de combustibles",
-        "score": 40.24,
-        "current_events": 4,
-        "previous_events": 0,
-        "documents": 4,
-        "unique_sources": 3,
-        "average_age_hours": null,
-        "average_stress": 60.0,
-        "momentum": "emergente",
-        "momentum_ratio": 5.0
-      },
-      {
-        "name": "Sector productivo, automotor y actividad empresarial",
-        "score": 40.13,
-        "current_events": 5,
+        "score": 41.08,
+        "current_events": 8,
         "previous_events": 0,
         "documents": 9,
         "unique_sources": 3,
         "average_age_hours": null,
-        "average_stress": 54.6,
+        "average_stress": 52.88,
         "momentum": "emergente",
-        "momentum_ratio": 6.0
+        "momentum_ratio": 9.0
       }
     ],
     "indicators": [
       {
         "name": "combustibles",
-        "score": 51.96,
-        "current_events": 14,
+        "score": 54.09,
+        "current_events": 20,
         "previous_events": 0,
-        "documents": 18,
+        "documents": 23,
         "unique_sources": 5,
         "average_age_hours": null,
-        "average_stress": 50.36,
+        "average_stress": 50.4,
         "momentum": "emergente",
-        "momentum_ratio": 15.0
+        "momentum_ratio": 21.0
       },
       {
         "name": "tipo de cambio",
-        "score": 51.01,
-        "current_events": 11,
+        "score": 51.44,
+        "current_events": 12,
         "previous_events": 0,
         "documents": 14,
         "unique_sources": 5,
         "average_age_hours": null,
-        "average_stress": 53.94,
+        "average_stress": 56.78,
         "momentum": "emergente",
-        "momentum_ratio": 12.0
+        "momentum_ratio": 13.0
       },
       {
         "name": "sistema financiero",
-        "score": 50.7,
-        "current_events": 11,
+        "score": 46.63,
+        "current_events": 12,
         "previous_events": 0,
-        "documents": 16,
-        "unique_sources": 5,
+        "documents": 13,
+        "unique_sources": 4,
         "average_age_hours": null,
-        "average_stress": 50.83,
+        "average_stress": 50.33,
         "momentum": "emergente",
-        "momentum_ratio": 12.0
+        "momentum_ratio": 13.0
       },
       {
         "name": "déficit fiscal",
-        "score": 45.13,
+        "score": 45.11,
         "current_events": 1,
         "previous_events": 0,
         "documents": 3,
@@ -2572,68 +2636,44 @@
         "momentum_ratio": 2.0
       },
       {
-        "name": "inflación",
-        "score": 44.01,
-        "current_events": 5,
+        "name": "reservas internacionales",
+        "score": 44.93,
+        "current_events": 8,
         "previous_events": 0,
-        "documents": 7,
+        "documents": 8,
         "unique_sources": 4,
         "average_age_hours": null,
-        "average_stress": 51.73,
+        "average_stress": 49.75,
         "momentum": "emergente",
-        "momentum_ratio": 6.0
+        "momentum_ratio": 9.0
       },
       {
-        "name": "reservas internacionales",
-        "score": 40.5,
-        "current_events": 7,
-        "previous_events": 0,
-        "documents": 7,
-        "unique_sources": 3,
-        "average_age_hours": null,
-        "average_stress": 49.57,
-        "momentum": "emergente",
-        "momentum_ratio": 8.0
-      },
-      {
-        "name": "empleo",
-        "score": 39.69,
+        "name": "inflación",
+        "score": 44.08,
         "current_events": 4,
         "previous_events": 0,
-        "documents": 5,
-        "unique_sources": 3,
+        "documents": 6,
+        "unique_sources": 4,
         "average_age_hours": null,
-        "average_stress": 54.5,
+        "average_stress": 57.67,
         "momentum": "emergente",
         "momentum_ratio": 5.0
       },
       {
-        "name": "deuda pública",
-        "score": 35.13,
-        "current_events": 1,
+        "name": "empleo",
+        "score": 36.6,
+        "current_events": 2,
         "previous_events": 0,
-        "documents": 1,
-        "unique_sources": 1,
+        "documents": 3,
+        "unique_sources": 2,
         "average_age_hours": null,
-        "average_stress": 72.0,
+        "average_stress": 53.5,
         "momentum": "emergente",
-        "momentum_ratio": 2.0
-      },
-      {
-        "name": "producto interno bruto",
-        "score": 34.93,
-        "current_events": 1,
-        "previous_events": 0,
-        "documents": 1,
-        "unique_sources": 1,
-        "average_age_hours": null,
-        "average_stress": 70.0,
-        "momentum": "emergente",
-        "momentum_ratio": 2.0
+        "momentum_ratio": 3.0
       },
       {
         "name": "salarios",
-        "score": 32.93,
+        "score": 32.91,
         "current_events": 1,
         "previous_events": 0,
         "documents": 1,
@@ -2642,12 +2682,36 @@
         "average_stress": 50.0,
         "momentum": "emergente",
         "momentum_ratio": 2.0
+      },
+      {
+        "name": "hidrocarburos",
+        "score": 30.45,
+        "current_events": 2,
+        "previous_events": 0,
+        "documents": 2,
+        "unique_sources": 1,
+        "average_age_hours": null,
+        "average_stress": 54.5,
+        "momentum": "emergente",
+        "momentum_ratio": 3.0
+      },
+      {
+        "name": "litio",
+        "score": 27.91,
+        "current_events": 1,
+        "previous_events": 0,
+        "documents": 1,
+        "unique_sources": 1,
+        "average_age_hours": null,
+        "average_stress": 0.0,
+        "momentum": "emergente",
+        "momentum_ratio": 2.0
       }
     ],
     "entities": [
       {
         "name": "YPFB",
-        "score": 50.11,
+        "score": 49.9,
         "current_events": 9,
         "previous_events": 0,
         "documents": 10,
@@ -2658,32 +2722,20 @@
         "momentum_ratio": 10.0
       },
       {
-        "name": "ASFI",
-        "score": 46.45,
-        "current_events": 10,
-        "previous_events": 0,
-        "documents": 14,
-        "unique_sources": 4,
-        "average_age_hours": null,
-        "average_stress": 54.37,
-        "momentum": "emergente",
-        "momentum_ratio": 11.0
-      },
-      {
         "name": "BCB",
-        "score": 46.39,
-        "current_events": 9,
+        "score": 49.76,
+        "current_events": 8,
         "previous_events": 0,
-        "documents": 10,
-        "unique_sources": 4,
+        "documents": 8,
+        "unique_sources": 5,
         "average_age_hours": null,
-        "average_stress": 58.11,
+        "average_stress": 56.38,
         "momentum": "emergente",
-        "momentum_ratio": 10.0
+        "momentum_ratio": 9.0
       },
       {
         "name": "INE",
-        "score": 45.13,
+        "score": 45.11,
         "current_events": 1,
         "previous_events": 0,
         "documents": 3,
@@ -2695,7 +2747,7 @@
       },
       {
         "name": "BID",
-        "score": 43.68,
+        "score": 43.56,
         "current_events": 5,
         "previous_events": 0,
         "documents": 5,
@@ -2707,19 +2759,31 @@
       },
       {
         "name": "FMI",
-        "score": 38.38,
-        "current_events": 4,
+        "score": 43.09,
+        "current_events": 5,
         "previous_events": 0,
-        "documents": 6,
+        "documents": 8,
+        "unique_sources": 4,
+        "average_age_hours": null,
+        "average_stress": 43.73,
+        "momentum": "emergente",
+        "momentum_ratio": 6.0
+      },
+      {
+        "name": "ASFI",
+        "score": 41.53,
+        "current_events": 9,
+        "previous_events": 0,
+        "documents": 10,
         "unique_sources": 3,
         "average_age_hours": null,
-        "average_stress": 41.42,
+        "average_stress": 53.33,
         "momentum": "emergente",
-        "momentum_ratio": 5.0
+        "momentum_ratio": 10.0
       },
       {
         "name": "IBCE",
-        "score": 33.93,
+        "score": 33.91,
         "current_events": 1,
         "previous_events": 0,
         "documents": 1,
@@ -2731,7 +2795,7 @@
       },
       {
         "name": "Aduana Nacional",
-        "score": 32.93,
+        "score": 32.91,
         "current_events": 1,
         "previous_events": 0,
         "documents": 1,
@@ -2743,7 +2807,7 @@
       },
       {
         "name": "MEFP",
-        "score": 32.93,
+        "score": 32.91,
         "current_events": 1,
         "previous_events": 0,
         "documents": 1,
@@ -2755,32 +2819,32 @@
       }
     ],
     "top_topic": {
-      "name": "Precios, alimentos y servicios básicos",
-      "score": 58.89,
-      "current_events": 21,
+      "name": "Sector productivo, automotor y actividad empresarial",
+      "score": 51.18,
+      "current_events": 13,
       "previous_events": 0,
-      "documents": 23,
-      "unique_sources": 6,
+      "documents": 17,
+      "unique_sources": 5,
       "average_age_hours": null,
-      "average_stress": 47.62,
+      "average_stress": 50.03,
       "momentum": "emergente",
-      "momentum_ratio": 22.0
+      "momentum_ratio": 14.0
     },
     "top_indicator": {
       "name": "combustibles",
-      "score": 51.96,
-      "current_events": 14,
+      "score": 54.09,
+      "current_events": 20,
       "previous_events": 0,
-      "documents": 18,
+      "documents": 23,
       "unique_sources": 5,
       "average_age_hours": null,
-      "average_stress": 50.36,
+      "average_stress": 50.4,
       "momentum": "emergente",
-      "momentum_ratio": 15.0
+      "momentum_ratio": 21.0
     },
     "top_entity": {
       "name": "YPFB",
-      "score": 50.11,
+      "score": 49.9,
       "current_events": 9,
       "previous_events": 0,
       "documents": 10,
@@ -2796,11 +2860,11 @@
     "frequency": "monthly",
     "minimum_documents_per_period": 2,
     "minimum_date": "2025-01-01",
-    "maximum_date": "2026-12-19",
-    "parsed_documents": 956,
-    "dated_documents": 950,
-    "out_of_range_documents": 6,
-    "undated_documents": 1591,
+    "maximum_date": "2026-12-20",
+    "parsed_documents": 962,
+    "dated_documents": 957,
+    "out_of_range_documents": 5,
+    "undated_documents": 1595,
     "series": [
       {
         "period": "2026-07",
@@ -2849,85 +2913,85 @@
       },
       {
         "period": "2026-12",
-        "documents": 51,
-        "stress_average": 51.29,
-        "unfavorable_percentage": 7.84,
-        "high_stress_percentage": 9.8,
-        "model_disagreement_percentage": 33.33,
-        "pulsobo_index": 32.31
+        "documents": 58,
+        "stress_average": 51.21,
+        "unfavorable_percentage": 8.62,
+        "high_stress_percentage": 8.62,
+        "model_disagreement_percentage": 32.76,
+        "pulsobo_index": 32.33
       }
     ]
   },
   "indicator_map": [
     {
       "name": "combustibles",
-      "count": 1307,
-      "percentage": 51.32
+      "count": 1314,
+      "percentage": 51.39
     },
     {
       "name": "tipo de cambio",
-      "count": 875,
-      "percentage": 34.35
+      "count": 876,
+      "percentage": 34.26
     },
     {
       "name": "hidrocarburos",
-      "count": 783,
-      "percentage": 30.74
+      "count": 785,
+      "percentage": 30.7
     },
     {
       "name": "sistema financiero",
-      "count": 707,
-      "percentage": 27.76
+      "count": 708,
+      "percentage": 27.69
     },
     {
       "name": "empleo",
-      "count": 483,
-      "percentage": 18.96
+      "count": 484,
+      "percentage": 18.93
     },
     {
       "name": "importaciones",
-      "count": 440,
-      "percentage": 17.28
+      "count": 442,
+      "percentage": 17.29
     },
     {
       "name": "exportaciones",
       "count": 360,
-      "percentage": 14.13
+      "percentage": 14.08
     },
     {
       "name": "reservas internacionales",
-      "count": 290,
-      "percentage": 11.39
+      "count": 291,
+      "percentage": 11.38
     },
     {
       "name": "inflación",
       "count": 220,
-      "percentage": 8.64
+      "percentage": 8.6
     },
     {
       "name": "déficit fiscal",
-      "count": 218,
+      "count": 219,
       "percentage": 8.56
     },
     {
       "name": "producto interno bruto",
       "count": 165,
-      "percentage": 6.48
+      "percentage": 6.45
     },
     {
       "name": "salarios",
       "count": 84,
-      "percentage": 3.3
+      "percentage": 3.29
     },
     {
       "name": "deuda pública",
       "count": 72,
-      "percentage": 2.83
+      "percentage": 2.82
     },
     {
       "name": "litio",
       "count": 46,
-      "percentage": 1.81
+      "percentage": 1.8
     },
     {
       "name": "balanza comercial",
@@ -2937,11 +3001,11 @@
   ],
   "source_analysis": {
     "ABI": {
-      "documents": 213,
+      "documents": 219,
       "favorable": 41,
-      "neutral": 161,
-      "desfavorable": 11,
-      "stress_average": 50.74
+      "neutral": 166,
+      "desfavorable": 12,
+      "stress_average": 50.72
     },
     "ASFI": {
       "documents": 19,
@@ -2965,11 +3029,11 @@
       "stress_average": 51.18
     },
     "El Deber": {
-      "documents": 583,
+      "documents": 584,
       "favorable": 165,
       "neutral": 291,
-      "desfavorable": 127,
-      "stress_average": 57.33
+      "desfavorable": 128,
+      "stress_average": 57.38
     },
     "El País": {
       "documents": 64,
@@ -3007,11 +3071,11 @@
       "stress_average": 47.59
     },
     "Unitel": {
-      "documents": 903,
-      "favorable": 179,
-      "neutral": 473,
-      "desfavorable": 251,
-      "stress_average": 58.42
+      "documents": 906,
+      "favorable": 180,
+      "neutral": 474,
+      "desfavorable": 252,
+      "stress_average": 58.4
     }
   }
 }
